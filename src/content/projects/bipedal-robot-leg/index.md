@@ -57,13 +57,13 @@ The first break was the V1 shell. The V2 shells are much stronger.
 
 ![The broken shell, with the printed layers torn apart along one side](./broken-shell.jpg)
 
-The second break happened during a hard movement, when a structural connector split in two because its geometry lacked the reinforcement to resist bending. Despite this failure, the shells stayed intact. The break encouraged me to reconsider how forces are distributed through the leg and how individual parts can be reinforced without adding unnecessary weight.
+The second break happened during a hard movement, when the nut block split in two because its geometry lacked the reinforcement to resist bending. Despite this failure, the shells stayed intact. The break encouraged me to reconsider how forces are distributed through the leg and how individual parts can be reinforced without adding unnecessary weight.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
-![The connector that split, still bolted to the extrusion, with the broken edge on the bracket next to it](./broken-connector.jpg)
+![The nut block that split, still bolted to the extrusion, with the broken edge on the bracket next to it](./broken-connector.jpg)
 
-![A closer look at the connector area where the parts came apart](./broken-connector-closeup.jpg)
+![A closer look at the nut block where the parts came apart](./broken-connector-closeup.jpg)
 
 </div>
 
