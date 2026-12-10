@@ -20,6 +20,7 @@ const projects = defineCollection({
       repo: z.string().url().optional(),
       demo: z.string().url().optional(),
       featured: z.boolean().default(false), // show on the home page
+      pinned: z.boolean().default(false), // always listed first
       draft: z.boolean().default(false), // hidden in production builds
     }),
 });

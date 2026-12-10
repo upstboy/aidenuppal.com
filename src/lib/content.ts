@@ -5,7 +5,8 @@ const showDrafts = import.meta.env.DEV;
 export async function getProjects() {
   const all = await getCollection('projects', (p) => showDrafts || !p.data.draft);
   return all.sort((a, b) => {
-    // featured first, then newest (by updated date, falling back to start date)
+    // pinned first, then featured, then newest (by updated date, falling back to start date)
+    if (a.data.pinned !== b.data.pinned) return a.data.pinned ? -1 : 1;
     if (a.data.featured !== b.data.featured) return a.data.featured ? -1 : 1;
     const ad = (a.data.updated ?? a.data.date).getTime();
     const bd = (b.data.updated ?? b.data.date).getTime();

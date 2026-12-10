@@ -14,6 +14,7 @@ tags: [robotics, esp32]      # free text, lowercase, reused across projects and 
 # repo: https://github.com/upstboy/repo-name
 # demo: https://example.com
 featured: false              # true puts it in the home page grid
+# pinned: true               # optional, always listed first on the home and projects pages
 draft: false                 # true hides it from the published site (still visible in `npm run dev`)
 ---
 

@@ -4,10 +4,10 @@ summary: The leg for my humanoid robot, from a modified LeRobot SO-101 arm to ro
 date: 2026-06-01
 status: in-progress
 tags: [robotics, 3d-printing, actuators]
-cover: ./leg-on-stand.jpg
-coverAlt: The orange 3D-printed robot leg hanging from its test stand
-coverPosition: center 40%
+cover: ./cover-collage.jpg
+coverAlt: The orange robot leg on its test stand next to the full CAD model of the leg
 featured: true
+pinned: true
 ---
 
 ## Overview
