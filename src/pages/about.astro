@@ -3,11 +3,7 @@ import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
 import { getProjects } from '../lib/content';
 
-// TODO: Swap the placeholder avatar for a real photo.
-// Drop a square image at src/assets/me.jpg, then uncomment the two lines below
-// and the <Image> block further down, and delete the initials <div>.
-// import { Image } from 'astro:assets';
-// import me from '../assets/me.jpg';
+// To use a real photo, add src/assets/me.jpg and swap the initials block below for an <Image>.
 
 const initials = SITE.author
   .split(' ')
@@ -27,21 +23,15 @@ const links = [
 <Base title="About" description={`A bit about ${SITE.author}.`}>
   <div class="mx-auto grid max-w-4xl gap-10 md:grid-cols-[14rem_1fr] md:gap-14">
     <aside class="flex flex-col items-start gap-5">
-      <!-- Placeholder avatar. Replace with the <Image> below once you have a photo. -->
       <div
         class="grid size-40 place-items-center rounded-2xl bg-gradient-to-br from-accent/40 via-accent/15 to-transparent text-4xl font-bold text-zinc-700 ring-1 ring-zinc-200 dark:text-zinc-200 dark:ring-zinc-800 md:size-48"
         aria-hidden="true"
       >
         {initials}
       </div>
-      <!--
-      <Image src={me} alt={SITE.author} width={384} height={384} class="size-40 rounded-2xl object-cover ring-1 ring-zinc-200 dark:ring-zinc-800 md:size-48" />
-      -->
-
       <div>
         <h1 class="text-2xl font-bold tracking-tight">{SITE.author}</h1>
-        <!-- TODO: where you are / what you do, in a few words -->
-        <p class="mt-1 text-sm text-zinc-500 dark:text-zinc-400">Robotics and embedded systems</p>
+        <p class="mt-1 text-sm text-zinc-500 dark:text-zinc-400">High school student building robots</p>
       </div>
 
       {
@@ -65,46 +55,41 @@ const links = [
     </aside>
 
     <div class="prose prose-zinc max-w-none dark:prose-invert prose-headings:tracking-tight prose-a:text-accent-strong dark:prose-a:text-accent">
-      <!--
-        TODO: Everything in this column is placeholder. Write it in your own voice, first person.
-        Structure:
-          Intro          two or three sentences, who you are and what this site is
-          What I build   your interests, shown through the four kinds of things you actually make (FRC is one of them)
-          Toolbox        a short list of what you work with, scannable
-          Right now      fills itself from in-progress projects, plus one line on what you are learning
-          Outside of robotics   optional
-          Get in touch / About this site
-      -->
-
       <p class="lead">
-        Hi. I'm Aiden. I build small robots and tinker with microcontrollers, and this site is where I keep track of all of it.
+        I am Aiden Uppal, a high school student who wants to become a robotics engineer. This site is where I document the robots I build, including
+        the parts that failed and what I changed because of them.
       </p>
 
       <h2>What I build</h2>
       <p>
-        <strong>Walking robots.</strong> TODO: this is the thread that runs through the Open Duck Mini and the bipedal leg. What draws you to legged
-        robots specifically? Balance, the mechanical side, watching something you printed actually take a step?
+        Most of my work is centered on legged robots. My largest project is a four-foot bipedal leg built around RobStride actuators, which is one
+        piece of a bigger goal: a six-foot humanoid with a tail, inspired by Shin Godzilla's fifth form. Alongside it, I built an Open Duck Mini to
+        learn how the electronics and software inside a small walking robot fit together.
       </p>
       <p>
-        <strong>Robots that learn.</strong> TODO: the LeRobot arms. Why imitation learning interests you, what you want to teach them, and how it
-        connects to the walking work, if it does.
+        I am also interested in robots that learn from demonstration. With the LeRobot arms, I recorded my own episodes and trained an ACT policy to
+        pick up a Lego brick. I am now learning reinforcement learning so that I can train walking behaviors in simulation rather than relying only on
+        pretrained policies.
       </p>
       <p>
-        <strong>Small hardware.</strong> TODO: the ESP32 and Raspberry Pi side. ePaper displays, camera boards, the odd mechanical fix like the table
-        leveling socks. The stuff you build in an evening because you wanted it to exist.
+        Some of my other projects started from smaller ideas. I built a talking dog collar that uses a camera and GPT-4o to speak for my dog, an AI
+        robot head named Sir Blinks-a-Lot, and 3D printed socks that level a wobbly table. I have also built a rotary vector gearbox, which uses a
+        planetary stage to drive a cycloidal stage for a very high reduction in a small package.
       </p>
+
+      <h2>Competition robotics</h2>
       <p>
-        <strong>Competition robots.</strong> TODO: with <a href="https://www.thebluealliance.com/team/7461" target="_blank" rel="noopener">FRC Team 7461</a>.
-        How many seasons, what you do on the team, and one concrete thing from the current robot, like the swerve drive or getting it into a
-        simulator. If FRC is how you got into all of this, one sentence saying so fits here.
+        I started in competition robotics with FTC Team 16965, where I competed in the 2023 and 2024 seasons and reached the state championship in 2023. Since the 2025 offseason I have been on
+        <a href="https://www.thebluealliance.com/team/7461" target="_blank" rel="noopener">FRC Team 7461</a>, and in 2026 I began mentoring an FTC
+        team.
       </p>
 
       <h2>Toolbox</h2>
       <ul>
-        <li><strong>Design:</strong> TODO, e.g. Onshape, 3D printing, Blender</li>
-        <li><strong>Electronics:</strong> TODO, e.g. ESP32, Raspberry Pi, servo buses, IMUs</li>
-        <li><strong>Code:</strong> TODO, e.g. Python, C++ on Arduino, a bit of Unity and C#</li>
-        <li><strong>Learning:</strong> TODO, e.g. imitation learning with LeRobot, RL for locomotion</li>
+        <li>Design: Onshape for CAD, Fusion 360 and Onshape for CAM, 3D printing and CNC</li>
+        <li>Electronics: Raspberry Pi, Feetech servos, RobStride actuators over CAN</li>
+        <li>Code: Python, and Rust for the leg's control code</li>
+        <li>Learning: imitation learning with LeRobot, reinforcement learning, MuJoCo</li>
       </ul>
 
       {
@@ -114,17 +99,23 @@ const links = [
             <ul>
               {current.map((p) => (
                 <li>
-                  <a href={`/projects/${p.id}/`}>{p.data.title}</a> — {p.data.summary}
+                  <a href={`/projects/${p.id}/`}>{p.data.title}</a>: {p.data.summary}
                 </li>
               ))}
             </ul>
           </>
         )
       }
-      <p>TODO: one line on what you are trying to learn or get better at this year.</p>
+      <p>
+        I am also designing a knee exoskeleton powered by two 20 Nm motors. It will be open source, mostly 3D printed and parametric, so that parts can
+        be resized to fit a specific person.
+      </p>
 
       <h2>Outside of robotics</h2>
-      <p>TODO, optional. Hobbies, music, sports, whatever rounds you out. Delete this section if you would rather keep the page about the work.</p>
+      <p>
+        Outside of robotics, I play golf, study Mandarin and spend time on physics, particularly quantum computing. In 2025, I placed first in my
+        division at Yale's Y-Quantum competition.
+      </p>
 
       <h2>Get in touch</h2>
       <p>

@@ -37,6 +37,8 @@ The collar uses a camera to watch what the dog is doing and what is around him. 
 
 The software is written in Python. Frames from the camera are sent to GPT-4o, which writes a short line in the dog's voice, and OpenAI's text to speech turns that line into audio for the speaker. The collar also keeps a small memory of what it has already seen so that the dog's voice stays consistent.
 
+![Diagram of how the collar works: the Raspberry Pi gets video from the camera, sends frames to GPT-4o for a description and a reply, then sends the reply to OpenAI's text to speech and plays it through the speaker](./system-diagram.jpg)
+
 The hardest problem was latency. While one frame is being processed, more frames keep arriving, and ignoring them would mean missing what was actually happening. To solve this, I built a dynamic frame buffer. It adjusts its size based on the frame rate and processing time, compares the incoming frames to find the one that changed the most, and only processes a frame if the difference passes a threshold. This allows the dog to react to what just happened rather than something from a few seconds earlier.
 
 ## What went wrong

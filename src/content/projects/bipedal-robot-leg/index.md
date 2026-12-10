@@ -29,6 +29,18 @@ The shells are now octagonal. The flat faces give better contact with the parts 
 
 ![The V1.5 leg partially assembled on the test stand, with the black octagonal shells around the actuators](./v15-partially-assembled.jpg)
 
+This is the full leg on the test stand, along with a short clip of it swinging from the hip.
+
+<div class="grid gap-4 sm:grid-cols-2 sm:items-start">
+
+![The full orange leg hanging from the test stand, from the hip down to the foot](./full-leg.jpg)
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/leg-swing-poster.jpg" class="mt-[1.25em] w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The full leg swinging forward and back on the test stand">
+  <source src="/videos/leg-swing.mp4" type="video/mp4" />
+</video>
+
+</div>
+
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
 ![CAD render of the full V1.5 leg](./cad-full-leg.jpg)
