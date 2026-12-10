@@ -1,0 +1,37 @@
+---
+title: Knee Exoskeleton
+summary: A partial-assist knee exoskeleton powered by two RobStride RS03 actuators, designed to be open source, parametric and mostly 3D printed.
+date: 2026-08-23
+status: in-progress
+tags: [robotics, exoskeleton, actuators, 3d-printing]
+cover: ./rs03-test-bench.jpg
+coverAlt: A RobStride RS03 actuator mounted on a bike stand with a green 3D printed mount and lever arm, next to its power supply
+coverPosition: center 40%
+featured: false
+---
+
+## Overview
+
+This is a knee exoskeleton that assists both knees, with one RobStride RS03 actuator at each knee. It is a partial-assist device, which means it shares the load with the wearer's own muscles rather than replacing them. I am designing it to be open source, parametric so that parts can be resized to fit a specific person, and mostly 3D printed. I am also building it as my science fair project.
+
+## Goals
+
+I set two measurable goals for the exoskeleton. The first is to remove at least 30 percent of the effort at the knee on every movement, including walking, stairs, ramps, sitting down, standing up, squats and lunges. The second is for the exoskeleton to understand what the wearer is doing and help at the right moment, with at least 95 percent of its activations counted as successful. An activation only counts if the help arrives on time, pushes in the right direction, is strong enough without being too strong, and is released quickly once the knee no longer needs it.
+
+## Sensors
+
+Each leg only has the sensors that commercial knee exoskeletons use: the encoder and torque estimate built into the RS03, and one IMU strapped to the thigh. There is no foot sensor, so the controller has to estimate which foot is on the ground, and how much weight it carries, from the motion of both legs.
+
+## Simulation
+
+Before anyone wears it, the controller is developed and tested in a simulator. The simulator plays back different movements, scores the controller against both goals and injects faults such as dropped CAN messages, frozen sensors and overheating motors to check that the exoskeleton fails safely. The control code itself never talks to hardware directly, so switching from the simulator to the real motors is a configuration change rather than a rewrite.
+
+## Test bench
+
+To test the actuator by hand, I mounted an RS03 on the same bike stand I use for the robot leg, with a 3D printed mount and a lever arm attached to aluminum extrusion. End stops limit the arm to 119 degrees of travel, and the torque is capped in software well below the motor's peak. The bench test is set up so that the motor pushes in whichever direction I move the lever, which will let me measure how quickly the assistance starts and stops before moving on to a worn prototype.
+
+![The RS03 test bench on the bike stand, with the green printed mount and lever arm and a 48V power supply clamped beside it](./rs03-test-bench.jpg)
+
+## Safety
+
+Because this is worn by a person, safety comes first. The motors switch themselves off if they stop receiving commands, the software limits torque, speed and joint angle, and any fault ramps the assistance down to zero. A hardware emergency stop that physically cuts motor power is required whenever someone wears it. An unpowered RS03 can be back-driven, so the knee goes limp rather than locking, which means the wearer must always be able to stand without assistance.
