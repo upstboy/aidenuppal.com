@@ -50,9 +50,17 @@ I needed a more stable setup to test on, so instead of buying a test rig I used 
 
 The first break was the V1 shell breaking. The V2 shells are way stronger.
 
+<div class="grid gap-4 sm:grid-cols-2 sm:items-start">
+
+![The broken red V1 shell still attached to the actuator](./v1-broken-shell.jpg)
+
 ![The red V1 leg on the floor after the shell broke, with the broken pieces beside it](./v1-shell-break.jpg)
 
+</div>
+
 The second break was a structural connector splitting in two during a hard movement, because it didn't have enough reinforcement to resist bending. The shells stayed intact this time, but it made me rethink how forces go through the leg and how to reinforce parts without adding a lot of weight.
+
+![The piece that split in two, held up to show the break](./split-nut-block.jpg)
 
 ## What's next
 
