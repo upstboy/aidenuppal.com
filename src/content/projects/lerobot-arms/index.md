@@ -19,6 +19,12 @@ These are LeRobot SO-101 arms, a cheap, open-source entry point into robotics at
 - **Servos:** Feetech STS3215, the upgraded 12V versions (5V versions are also available)
 - **Cameras:** 2, one mounted on the claw and one on a fan about a foot from the table for a landscape view
 
+Here is one of the arms picking up a bottle and setting it down on a coaster.
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/lerobot-arm-pick-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="An orange SO-101 arm reaching across the table, picking up a small bottle and placing it on a coaster">
+  <source src="/videos/lerobot-arm-pick.mp4" type="video/mp4" />
+</video>
+
 ## Imitation learning
 
 The task I chose was to pick up a yellow Lego brick and place it into a bowl. I knew before starting that color choice mattered, since a lack of contrast can cause problems, so I picked a bright color that stood out against the dark table.

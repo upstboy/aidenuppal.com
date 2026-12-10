@@ -93,14 +93,14 @@ const links = [
       </p>
       <p>
         Some of my other projects started from smaller ideas. I built a talking dog collar that uses a camera and GPT-4o to speak for my dog, an AI
-        robot head named Sir Blinks-a-Lot, and <a href="/blog/table-leveling-socks/">3D printed socks that level my CNC table</a>. I have also built a <a href="/projects/rv-gearbox/">rotary vector gearbox</a>, which uses a
+        robot head named Sir Blinks-a-Lot, and 3D printed socks that level my CNC table. I have also built a rotary vector gearbox, which uses a
         planetary stage to drive a cycloidal stage for a very high reduction in a small package.
       </p>
 
       <h2>Competition robotics</h2>
       <p>
         I started in competition robotics with FTC Team 16965, where I competed in the 2023 and 2024 seasons and reached the state championship in 2023. Since the 2025 offseason I have been on
-        <a href="https://www.thebluealliance.com/team/7461" target="_blank" rel="noopener">FRC Team 7461</a>, where I am the design lead. In that
+        FRC Team 7461, where I am the design lead. In that
         role, I try to give newer members ownership of real subsystems so that they learn to design mechanisms on their own rather than only
         assembling mine. I also founded a robotics club for middle school students at my school, which about 14 students attend each week.
       </p>
@@ -120,7 +120,7 @@ const links = [
             <ul>
               {current.map((p) => (
                 <li>
-                  <a href={`/projects/${p.id}/`}>{p.data.title}</a>: {p.data.summary}
+                  {p.data.title}: {p.data.summary}
                 </li>
               ))}
             </ul>
@@ -143,8 +143,8 @@ const links = [
 
       <h2>About this site</h2>
       <p>
-        Built with <a href="https://astro.build" target="_blank" rel="noopener">Astro</a>, hosted on GitHub Pages. Every post and project is a Markdown
-        file in <a href={SITE.social.github + '/aidenuppal.com'} target="_blank" rel="noopener">a public repo</a>.
+        Built with Astro, hosted on GitHub Pages. Every post and project is a Markdown
+        file in a public repo.
       </p>
     </div>
   </div>

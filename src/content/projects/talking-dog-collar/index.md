@@ -51,6 +51,12 @@ The camera was the other challenge. My dog is a large golden retriever, and his 
 
 When I tested the collar in public, people who were nervous at first became much more comfortable once they heard lines like "I'm just excited to see you!" My friend's mom even laughed when she heard it.
 
+In this clip from the demo, the collar talks as my dog waits by the car and then goes on a walk. Unmute it to hear the collar.
+
+<video autoplay loop muted playsinline controls preload="metadata" poster="/videos/collar-walk-poster.jpg" class="mx-auto w-full max-w-sm rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="My dog waiting at the car and then walking on a gravel path while the collar speaks">
+  <source src="/videos/collar-walk.mp4" type="video/mp4" />
+</video>
+
 These are some of the things it said on our walks:
 
 - "Oh this is the best, keep those belly rubs coming!"

@@ -44,3 +44,9 @@ To make him feel more alive when nobody is talking to him, I added random idle m
 ## Demo
 
 In the [demo video](https://youtu.be/B9AMRwF5B-0), he introduces himself and runs a round of trivia, asking each question, checking the answer and encouraging the player after every response.
+
+This clip is from the trivia round. Unmute it to hear him.
+
+<video autoplay loop muted playsinline controls preload="metadata" poster="/videos/sir-blinks-trivia-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="Sir Blinks-a-Lot asking trivia questions while the question and answer choices show on the laptop next to him">
+  <source src="/videos/sir-blinks-trivia.mp4" type="video/mp4" />
+</video>
