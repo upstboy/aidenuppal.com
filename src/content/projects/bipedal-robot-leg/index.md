@@ -24,6 +24,10 @@ For the foot, I took the handle from the leader arm, imported the STEP file and 
 
 I started the current leg in summer 2026. It uses RobStride actuators, and for V1.5 I made modular shells that wrap around them, with built-in nut pockets and standard mounting points for external covers, hard stops and other parts. It started as a way to attach covers without changing the structure underneath, but it ended up making the leg noticeably stiffer than the previous design.
 
+The shells are octagonal now, which gives them flat faces for better contact with the parts they mount to and makes it easier to screw things in.
+
+![The V1.5 leg partially assembled on the test stand, with the black octagonal shells around the actuators](./v15-partially-assembled.jpg)
+
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
 ![CAD render of the full V1.5 leg](./cad-full-leg.jpg)
@@ -50,17 +54,17 @@ I needed a more stable setup to test on, so instead of buying a test rig I used 
 
 The first break was the V1 shell breaking. The V2 shells are way stronger.
 
-<div class="grid gap-4 sm:grid-cols-2 sm:items-start">
-
-![The broken red V1 shell still attached to the actuator](./v1-broken-shell.jpg)
-
-![The red V1 leg on the floor after the shell broke, with the broken pieces beside it](./v1-shell-break.jpg)
-
-</div>
+![The broken shell, with the printed layers torn apart along one side](./broken-shell.jpg)
 
 The second break was a structural connector splitting in two during a hard movement, because it didn't have enough reinforcement to resist bending. The shells stayed intact this time, but it made me rethink how forces go through the leg and how to reinforce parts without adding a lot of weight.
 
-![The piece that split in two, held up to show the break](./split-nut-block.jpg)
+<div class="grid gap-4 sm:grid-cols-2 sm:items-start">
+
+![The connector that split, still bolted to the extrusion, with the broken edge on the bracket next to it](./broken-connector.jpg)
+
+![A closer look at the connector area where the parts came apart](./broken-connector-closeup.jpg)
+
+</div>
 
 ## What's next
 
