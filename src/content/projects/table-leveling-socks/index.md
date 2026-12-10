@@ -1,13 +1,12 @@
 ---
 title: Table Leveling Socks
-summary: Adjustable 3D-Printed socks with a rubber base that slide onto table legs with openings to add leveling spacers. # TODO
-date: 2026-10-31 # TODO: when you started
-status: done # in-progress | done | paused
+summary: Adjustable 3D-printed socks with a rubber base that slide onto table legs with openings to add leveling spacers.
+date: 2026-10-31
+status: done
 tags: [3d-printing, mechanical, product-design]
 cover: ./BackView.jpg
 coverAlt: A black 3D-printed sock fitted over the corner of an L-shaped steel table leg, seen from behind
 coverPosition: center 60%
-# repo: https://github.com/upstboy/your-repo
 featured: false
 ---
 
@@ -41,8 +40,4 @@ The sock needs to reduce friction and also add easy leveling access. To reduce f
 
 ## Testing
 
-Without any socks table was rocking ~1/8", after adding socks on all four tables and adding 1/8" spacers to two legs there was no rocking. There has not been continuous load testing yet but the spacers and socks should hold up due to being printed on a high infill.
-
-## Status and next steps
-
-- TODO: Update after continued testing under load
+Without any socks the table was rocking ~1/8", after adding socks on all four legs and adding 1/8" spacers to two legs there was no rocking. There has not been continuous load testing yet but the spacers and socks should hold up due to being printed on a high infill.
