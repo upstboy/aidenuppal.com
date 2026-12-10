@@ -29,6 +29,16 @@ I could have 3D printed a torso, but aside from a sleeker look there would have 
 
 </div>
 
+Here I am with the finished prototype.
+
+<div class="grid gap-4 sm:grid-cols-2 sm:items-start">
+
+![Me kneeling next to the humanoid in its SpongeBob shirt, with the laptop that controls it on the floor](./humanoid-with-me.jpg)
+
+![Me giving a thumbs up next to the humanoid, with one of its arms raised behind my shoulder](./humanoid-thumbs-up.jpg)
+
+</div>
+
 ## Control
 
 For record and replay and teleoperation, I used phosphobot's software. I ran into temperature read errors when using both arms at once, even though Feetech's own software could read the temperatures, so I had to split control, with one arm running on a MacBook and the other on my PC. Recording demos for the legs was much simpler.
