@@ -6,20 +6,20 @@ tags: [robotics, raspberry-pi, open-duck]
 project: open-duck-mini
 ---
 
-The assembly went pretty well, but I had a few problems along the way.
+Overall, the assembly went well, but I ran into a few problems along the way.
 
 ## Charging
 
-At first it wasn't charging properly, so it was dying really fast and powering off. It turns out you can only charge it with a USB-C to USB-A charger, not USB-C to USB-C.
+At first, the robot was not charging properly, so it would die quickly and power off. It turned out that it can only be charged with a USB-C to USB-A charger, not USB-C to USB-C.
 
 ## The switches
 
-The switches weren't working initially. It was mainly a wiring problem, but I had to do some debugging to make sure. It helped me realize how important the switches actually are for it to walk properly, and that's something I can take inspiration from for my own builds.
+The switches did not work initially. The cause was mainly a wiring problem, but I had to do some debugging to confirm it. This helped me realize how important those switches are for the robot to walk properly, which is something I can take inspiration from in my own builds.
 
 ## The SD card
 
-My SD card started failing at one point, so I had to swap it out. I learned that's not easy to do on this robot, so I made a mod for it: a back head that mounts the Raspberry Pi with external cable management for the big cables. It keeps the camera cable in easily, and you can run HDMI too.
+At one point my SD card started failing, so I had to replace it. I learned that swapping the SD card is not easy on this robot, so I designed a mod for it: a back head that mounts the Raspberry Pi with external cable management for the larger cables. It keeps the camera cable in place and leaves room to run an HDMI cable as well.
 
 ## Next
 
-Learning basic MuJoCo so I can train it to do a different movement, and adding an RPLIDAR C1 lidar sensor.
+My next steps are learning basic MuJoCo so that I can train the robot to do a different movement, and adding an RPLIDAR C1 lidar sensor.

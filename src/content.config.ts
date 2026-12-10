@@ -17,6 +17,7 @@ const projects = defineCollection({
       cover: image().optional(), // relative path to an image next to the .md file
       coverAlt: z.string().optional(),
       coverPosition: z.string().optional(), // CSS object-position, e.g. 'center 30%' to keep the top of a tall photo
+      coverVideo: z.string().optional(), // looping muted video in public/, e.g. '/videos/x.mp4'; cover is its poster
       repo: z.string().url().optional(),
       demo: z.string().url().optional(),
       featured: z.boolean().default(false), // show on the home page

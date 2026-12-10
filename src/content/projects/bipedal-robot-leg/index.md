@@ -6,25 +6,26 @@ status: in-progress
 tags: [robotics, 3d-printing, actuators]
 cover: ./cover-collage.jpg
 coverAlt: The orange robot leg on its test stand next to the full CAD model of the leg
+coverVideo: /videos/leg-kick-cad.mp4 # real kick next to the CAD assembly moving through the same kick
 featured: true
 pinned: true
 ---
 
 ## Overview
 
-This leg is part of a bigger project. The full robot I want to build is a humanoid with a tail, inspired by Shin Godzilla's fifth form. I've gone through roughly 14 major iterations of this leg, not counting the SO-101 leg, and I'm currently on version 1.5.
+This leg is part of a larger project. The full robot I want to build is a humanoid with a tail, inspired by Shin Godzilla's fifth form. I have gone through roughly 14 major iterations of this leg, not counting the SO-101 leg, and I am currently on version 1.5.
 
 ## Where it started
 
-Before this leg, back in summer 2025, I made a leg from a modified LeRobot SO-101 arm, using the 12V Feetech STS3215 servos. I had seen other designs online but went a different direction by reversing the mounting of the 3D printed piece on the 2nd and 5th servos. That gave the knee a mechanical lock, so the leg can stand without bending the other way or needing the servo to hold torque the whole time.
+Before this leg, in summer 2025, I built a leg from a modified LeRobot SO-101 arm using the 12V Feetech STS3215 servos. I had seen other designs online, but I chose a different direction by reversing the mounting of the 3D-printed piece on the 2nd and 5th servos. This gave the knee a mechanical lock, allowing the leg to stand without bending the other way or requiring the servo to hold torque the entire time.
 
-For the foot, I took the handle from the leader arm, imported the STEP file and widened it so it presses against the inside of a shoe and holds itself in. Once the leg was done I ran some movement tests, including a walking motion and kicking a ball.
+For the foot, I imported the STEP file for the leader arm's handle and widened it so that it presses against the inside of a shoe and holds itself in place. Once the leg was complete, I ran movement tests, including a walking motion and kicking a ball.
 
 ## Version 1.5
 
-I started the current leg in summer 2026. It uses RobStride actuators, and for V1.5 I made modular shells that wrap around them, with built-in nut pockets and standard mounting points for external covers, hard stops and other parts. It started as a way to attach covers without changing the structure underneath, but it ended up making the leg noticeably stiffer than the previous design.
+I started the current leg in summer 2026. It uses RobStride actuators, and for V1.5 I designed modular shells that wrap around them, with integrated nut pockets and standardized mounting points for external covers, hard stops and other components. What began as a way to attach covers without modifying the structure underneath ended up making the leg noticeably stiffer than the previous design.
 
-The shells are octagonal now, which gives them flat faces for better contact with the parts they mount to and makes it easier to screw things in.
+The shells are now octagonal. The flat faces give better contact with the parts they mount to and make it easier to screw components in.
 
 ![The V1.5 leg partially assembled on the test stand, with the black octagonal shells around the actuators](./v15-partially-assembled.jpg)
 
@@ -44,19 +45,19 @@ The shells are octagonal now, which gives them flat faces for better contact wit
 
 ## Control
 
-I wrote the control code in Rust. It runs the motors in MIT control mode and talks to them through RobStride's USB to CAN adapter.
+I wrote the control code in Rust. It runs the motors in MIT control mode and communicates with them through RobStride's USB to CAN adapter.
 
 ## Testing
 
-I needed a more stable setup to test on, so instead of buying a test rig I used my younger brother's bike stand with a 3D printed balancing piece and a gym weight as a counterweight.
+Early on, I needed a more stable setup for testing. Rather than buying a test rig, I repurposed my younger brother's bike stand, designed a 3D-printed balancing piece for it, and used a gym weight as a counterweight.
 
 ## What went wrong
 
-The first break was the V1 shell breaking. The V2 shells are way stronger.
+The first break was the V1 shell. The V2 shells are much stronger.
 
 ![The broken shell, with the printed layers torn apart along one side](./broken-shell.jpg)
 
-The second break was a structural connector splitting in two during a hard movement, because it didn't have enough reinforcement to resist bending. The shells stayed intact this time, but it made me rethink how forces go through the leg and how to reinforce parts without adding a lot of weight.
+The second break happened during a hard movement, when a structural connector split in two because its geometry lacked the reinforcement to resist bending. Despite this failure, the shells stayed intact. The break encouraged me to reconsider how forces are distributed through the leg and how individual parts can be reinforced without adding unnecessary weight.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
@@ -68,4 +69,4 @@ The second break was a structural connector splitting in two during a hard movem
 
 ## What's next
 
-The next version uses sheet metal to make the leg more rigid while cutting weight.
+The next version incorporates sheet metal to improve the leg's rigidity while reducing its weight.

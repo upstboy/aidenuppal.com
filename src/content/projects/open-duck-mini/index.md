@@ -13,7 +13,7 @@ featured: true
 
 ## Overview
 
-The Open Duck Mini is a miniature BDX Droid. I built one to learn more about the electronics in a robot along with the software that allows it to walk.
+The Open Duck Mini is a miniature BDX Droid. I built one to learn more about the electronics inside a walking robot, along with the software that actually allows it to walk.
 
 ## Hardware
 
@@ -25,11 +25,11 @@ The Open Duck Mini is a miniature BDX Droid. I built one to learn more about the
 
 ## Software
 
-I connected the Raspberry Pi to tnkr.ai and ran the calibration scripts through the website. After that I ran a pretrained walking policy and got it walking.
+To get it walking, I connected the Raspberry Pi to tnkr.ai and ran the calibration scripts through the website. Once the servos were calibrated, I ran a pretrained walking policy and the robot was able to walk.
 
 ## Status
 
-Got the robot walking, next step is to learn some MuJoCo and train it to do a different movement.
+The robot is walking. My next step is to learn MuJoCo so that I can train it to do a different movement rather than relying only on the pretrained policy.
 
 ## What's next
 

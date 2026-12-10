@@ -11,7 +11,7 @@ featured: false
 
 ## Overview
 
-These are LeRobot SO-101 arms, a cheap, open-source entry point into robotics at around $100 per arm. Being new and open source, there were a few hiccups, but the LeRobot members on the Discord were all really helpful and software issues got fixed quickly.
+These are LeRobot SO-101 arms, a cheap, open-source entry point into robotics at around $100 per arm. Because the project was new and open source, there were a few hiccups, but the members of the LeRobot Discord were extremely helpful and software issues were usually fixed quickly.
 
 ## Build
 
@@ -21,19 +21,19 @@ These are LeRobot SO-101 arms, a cheap, open-source entry point into robotics at
 
 ## Imitation learning
 
-The task I chose was to pick up a yellow Lego brick and put it into a bowl. I knew color choice was important, since a lack of contrast can cause problems, so I picked a bright color that stood out against the dark table.
+The task I chose was to pick up a yellow Lego brick and place it into a bowl. I knew before starting that color choice mattered, since a lack of contrast can cause problems, so I picked a bright color that stood out against the dark table.
 
-I recorded 50 episodes to start but had problems with the camera timing out in the middle. Lowering the camera quality helped it happen less, and if a crash did happen I would rerun the command with the resume flag to keep going without losing any data.
+I recorded 50 episodes to start, but the camera kept timing out in the middle of recordings. Lowering the camera quality made it happen less often, and when a crash did happen, I reran the command with the resume flag so that no data was lost.
 
-I trained an ACT policy on those 50 episodes and the results were mixed. The arm got close to the brick but kept going back to its resting position and trying again. My mistake was that I had left myself moving the arm into the resting position in the recordings. The shadows were also pretty big, so I added more contrast by putting a white sheet over the table and adding more lighting.
+I trained an ACT policy on those 50 episodes, and the results were mixed. The arm got close to the brick but kept returning to its resting position and trying again. I realized my mistake was that I had recorded myself moving the arm back to the resting position in every episode. The shadows on the table were also large, so I added contrast by placing a white sheet over the table and adding more lighting.
 
-After that I recorded 100 new episodes and trained again. This time there was a clear improvement. The arm got within a few inches of the brick, only off in one direction, and moved toward the bowl to drop it.
+After those changes, I recorded 100 new episodes and trained the policy again. This time there was a clear improvement: the arm got within a few inches of the brick, off in only one direction, and moved toward the bowl to drop it.
 
-Recording episodes was a time-consuming process, and if imitation learning couldn't fully handle a task this simple, I don't think it would be the best approach for more complex ones.
+Recording episodes by hand was time-consuming, and if imitation learning could not fully handle a task this simple, I do not think it would be the best approach for more complex ones.
 
 ## Humanoid prototype
 
-After that I used the arms on my first humanoid prototype, with legs based on the same SO-101 design. For the body I used an off-the-shelf rectangular bin instead of printing a torso. Since it's injection molded, it's stronger and barely stretches under the pull of the arms. To give it some personality I put a SpongeBob shirt on it.
+After that, I used the arms on my first humanoid prototype, with legs based on the same SO-101 design. Rather than 3D printing a torso, I used an off-the-shelf rectangular bin. Because it is injection molded, it is stronger than a printed part and barely stretches under the pull of the arms. To give it some personality, I put a SpongeBob shirt on it.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
@@ -43,7 +43,6 @@ After that I used the arms on my first humanoid prototype, with legs based on th
 
 </div>
 
-For record and replay and teleoperation I used phosphobot's software. I ran into temperature read errors when using both arms at once, even though Feetech's own software could read the temperatures, so I had to split control with one arm on a MacBook and the other on my PC.
+For record and replay and teleoperation, I used phosphobot's software. I ran into temperature read errors when using both arms at once, even though Feetech's own software could read the temperatures, so I had to split control, with one arm running on a MacBook and the other on my PC.
 
-Something I noticed was that phosphobot needs every motor to be connected or it won't work at all, even though record and replay should be able to work with whatever servos are there. A real robot shouldn't completely stop because one motor breaks. It made me realize how important it is for a robot to keep working toward its goal even after damage.
-
+While experimenting with the legs, I noticed that phosphobot refuses to run unless every motor is connected, even though record and replay should work with whatever servos are present. A real robot should not stop completely because a single motor fails. This made me realize how important it is for a robot to keep working toward its objective, even after it has been damaged.

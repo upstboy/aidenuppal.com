@@ -13,9 +13,9 @@ featured: false
 
 ## Overview
 
-The idea came from a walk with my dad and our dog. We ran into my friend's mom, and when my dog rushed toward her to say hi she got scared, stepped back and fell. A lot of people are afraid of dogs because they don't know what the dog is thinking, so I wanted to build something that would just tell them.
+The idea for this project came from a walk with my dad and our dog. We ran into my friend's mom, and when my dog rushed toward her to say hello, she got scared, stepped back and fell. Many people are afraid of dogs because they do not understand what the dog is thinking, so I wanted to build something that could tell them.
 
-The collar uses a camera to watch what the dog is doing and what's around him, then an AI model writes what he'd probably say, like "I'm so happy to see you!", and a speaker on the collar says it out loud.
+The collar uses a camera to watch what the dog is doing and what is around him. An AI model then writes what he would probably say, such as "I'm so happy to see you!", and a speaker on the collar says it out loud.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
@@ -35,24 +35,24 @@ The collar uses a camera to watch what the dog is doing and what's around him, t
 
 ## Software
 
-It's written in Python. Frames from the camera go to GPT-4o, which writes a short line in the dog's voice, and OpenAI's text to speech turns that into audio for the speaker. It also keeps a small memory of things it has already seen so the dog's voice stays consistent.
+The software is written in Python. Frames from the camera are sent to GPT-4o, which writes a short line in the dog's voice, and OpenAI's text to speech turns that line into audio for the speaker. The collar also keeps a small memory of what it has already seen so that the dog's voice stays consistent.
 
-The hardest part was latency. While one frame is being processed, more frames keep coming in, and if I just ignored them I'd miss what was actually happening. So I made a dynamic frame buffer. It changes size based on the frame rate and how long processing takes, compares the new frames to find the one that changed the most, and only sends a frame if the difference is past a threshold. That way the dog reacts to what just happened instead of something from a few seconds ago.
+The hardest problem was latency. While one frame is being processed, more frames keep arriving, and ignoring them would mean missing what was actually happening. To solve this, I built a dynamic frame buffer. It adjusts its size based on the frame rate and processing time, compares the incoming frames to find the one that changed the most, and only processes a frame if the difference passes a threshold. This allows the dog to react to what just happened rather than something from a few seconds earlier.
 
 ## What went wrong
 
-At first the AI sounded way too formal. Dogs don't say things like "I am currently experiencing excitement," so I wrote a custom prompt to make it sound more natural and excited.
+At first, the AI sounded far too formal. Dogs do not say things like "I am currently experiencing excitement," so I wrote a custom prompt that produced more natural, enthusiastic lines.
 
-The other problem was the camera. My dog is a big golden retriever, and his fur kept getting in the way. One camera on the collar also couldn't see much once he went from sitting to walking. I fixed it by putting the Pi and camera on the person walking him and keeping the speaker on the collar, so it still sounds like the dog is the one talking.
+The camera was the other challenge. My dog is a large golden retriever, and his fur kept getting in the way. A single camera on the collar also could not see much once he moved from sitting to walking. I solved this by moving the Pi and camera to the person walking him while keeping the speaker on the collar, which preserved the illusion that the dog was the one talking.
 
 ## Results
 
-When I tested it in public, people who were nervous at first got a lot more comfortable once they heard things like "I'm just excited to see you!" My friend's mom even laughed when she heard it.
+When I tested the collar in public, people who were nervous at first became much more comfortable once they heard lines like "I'm just excited to see you!" My friend's mom even laughed when she heard it.
 
-Here are some of the things it said on our walks:
+These are some of the things it said on our walks:
 
 - "Oh this is the best, keep those belly rubs coming!"
 - "Looks like we're getting ready for a car ride, my favorite!"
 - "The road is closed ahead, but that won't stop us. Let's find a different path!"
 
-There's a [demo video](https://youtu.be/tnA5LipYwO4) and a [short paper](https://github.com/upstboy/Talking-Dog-Collar/blob/main/TalkingDogCollar_Paper.pdf) I wrote about it.
+There is a [demo video](https://youtu.be/tnA5LipYwO4) and a [short paper](https://github.com/upstboy/Talking-Dog-Collar/blob/main/TalkingDogCollar_Paper.pdf) I wrote about the project.

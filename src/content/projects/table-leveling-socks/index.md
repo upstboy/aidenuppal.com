@@ -1,6 +1,6 @@
 ---
 title: Table Leveling Socks
-summary: Adjustable 3D-printed socks with a rubber base that slide onto table legs with openings to add leveling spacers.
+summary: Adjustable 3D-printed socks with a rubber base that slide onto table legs, with openings for leveling spacers.
 date: 2026-10-31
 status: done
 tags: [3d-printing, mechanical, product-design]
@@ -12,7 +12,7 @@ featured: false
 
 ## Overview
 
-The Little Giant table I bought would rock on my uneven garage floor, and using metal spacers would lead to metal-on-metal contact which could slip easily. I designed 3D-Printable "socks" that could slide onto the L-shaped table legs easily to level the table.
+The Little Giant table I bought would rock on my uneven garage floor. Metal spacers would have fixed the height difference, but they would also create metal-on-metal contact that could slip easily. Instead, I designed 3D-printable "socks" that slide onto the L-shaped table legs and make it easy to level the table.
 
 ## In action
 
@@ -22,7 +22,7 @@ The Little Giant table I bought would rock on my uneven garage floor, and using 
 
 ## How it works
 
-The sock needs to reduce friction and also add easy leveling access. To reduce friction a small TPU insert was added for better grip. The insert was printed at 100% infill to reduce compression. An opening was created in the side of the sock so that L-shaped inserts can be added to level different legs of the table easily.
+The sock had two jobs: reduce slipping and make leveling easy. To improve grip, I added a small TPU insert at the base, printed at 100% infill so that it would not compress under the weight of the table. I also left an opening in the side of the sock so that L-shaped inserts can be slid in to level each leg independently.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
@@ -36,8 +36,8 @@ The sock needs to reduce friction and also add easy leveling access. To reduce f
 
 - **Material:** Plastic sock printed in PETG-CF, rubber insert printed in TPU 95A
 - **Fit:** Specifically designed to fit on the Little Giant MT1
-- **Iterations:** No problems found yet, if something changes will update with a new iteration.
+- **Iterations:** No problems found yet. If something changes, I will update this with a new iteration.
 
 ## Testing
 
-Without any socks the table was rocking ~1/8", after adding socks on all four legs and adding 1/8" spacers to two legs there was no rocking. There has not been continuous load testing yet but the spacers and socks should hold up due to being printed on a high infill.
+Without any socks, the table rocked about 1/8". After adding socks to all four legs and 1/8" spacers to two of them, there was no rocking at all. I have not done continuous load testing yet, but because the spacers and socks were printed at a high infill, I expect them to hold up.

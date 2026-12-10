@@ -8,7 +8,7 @@ interface Props {
   project: CollectionEntry<'projects'>;
 }
 const { project } = Astro.props;
-const { title, summary, cover, coverAlt, coverPosition, tags, status } = project.data;
+const { title, summary, cover, coverAlt, coverPosition, coverVideo, tags, status } = project.data;
 ---
 
 <article
@@ -16,7 +16,20 @@ const { title, summary, cover, coverAlt, coverPosition, tags, status } = project
 >
   <div class="aspect-[16/10] overflow-hidden bg-zinc-100 dark:bg-zinc-800">
     {
-      cover ? (
+      coverVideo ? (
+        <video
+          autoplay
+          loop
+          muted
+          playsinline
+          preload="metadata"
+          poster={cover?.src}
+          aria-label={coverAlt ?? title}
+          class="h-full w-full bg-white object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+        >
+          <source src={coverVideo} type="video/mp4" />
+        </video>
+      ) : cover ? (
         <Image
           src={cover}
           alt={coverAlt ?? title}
