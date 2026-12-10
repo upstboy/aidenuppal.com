@@ -1,7 +1,7 @@
 ---
 title: Talking Dog Collar
 summary: A Raspberry Pi collar that watches what my dog is doing and speaks for him, using GPT-4o to turn what the camera sees into things a dog would say.
-date: 2024-07-01
+date: 2024-07-09
 status: done
 tags: [raspberry-pi, ai, python]
 cover: ./road-closed.jpg

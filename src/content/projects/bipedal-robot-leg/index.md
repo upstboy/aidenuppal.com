@@ -1,7 +1,7 @@
 ---
 title: Bipedal Robot Leg
 summary: The leg for my humanoid robot, from a modified LeRobot SO-101 arm to roughly 14 major iterations of my own design.
-date: 2026-06-01
+date: 2026-06-23
 status: in-progress
 tags: [robotics, 3d-printing, actuators]
 cover: ./cover-collage.jpg

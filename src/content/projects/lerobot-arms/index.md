@@ -1,7 +1,7 @@
 ---
 title: LeRobot Arms
-summary: LeRobot SO-101 arms I used to learn imitation learning, and later as the arms on my first humanoid prototype.
-date: 2025-06-01
+summary: LeRobot SO-101 arms I built to learn imitation learning, training an ACT policy to pick up a Lego brick and drop it into a bowl.
+date: 2025-03-01
 status: done
 tags: [robotics, machine-learning, lerobot, 3d-printing]
 cover: ./arm-grabbing-bottle.jpg
@@ -31,18 +31,4 @@ After those changes, I recorded 100 new episodes and trained the policy again. T
 
 Recording episodes by hand was time-consuming, and if imitation learning could not fully handle a task this simple, I do not think it would be the best approach for more complex ones.
 
-## Humanoid prototype
-
-After that, I used the arms on my first humanoid prototype, with legs based on the same SO-101 design. Rather than 3D printing a torso, I used an off-the-shelf rectangular bin. Because it is injection molded, it is stronger than a printed part and barely stretches under the pull of the arms. To give it some personality, I put a SpongeBob shirt on it.
-
-<div class="grid gap-4 sm:grid-cols-2 sm:items-start">
-
-![The humanoid prototype with a blue bin as its body, SO-101 arms and legs, standing in sneakers](./humanoid-bin-body.jpg)
-
-![The same humanoid prototype wearing a SpongeBob shirt over the bin](./humanoid-spongebob.jpg)
-
-</div>
-
-For record and replay and teleoperation, I used phosphobot's software. I ran into temperature read errors when using both arms at once, even though Feetech's own software could read the temperatures, so I had to split control, with one arm running on a MacBook and the other on my PC.
-
-While experimenting with the legs, I noticed that phosphobot refuses to run unless every motor is connected, even though record and replay should work with whatever servos are present. A real robot should not stop completely because a single motor fails. This made me realize how important it is for a robot to keep working toward its objective, even after it has been damaged.
+I later used these arms on my [LeRobot humanoid](/projects/lerobot-humanoid/).
