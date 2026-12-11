@@ -11,4 +11,9 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
   integrations: [sitemap(), pagefind()],
+  // Put the CSS inside each page. Linked CSS files get a new name on every build and the old ones
+  // disappear on deploy, so a page someone already had open could load without any styling.
+  build: {
+    inlineStylesheets: 'always',
+  },
 });
