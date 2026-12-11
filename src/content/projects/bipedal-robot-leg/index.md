@@ -21,6 +21,18 @@ Before this leg, in summer 2025, I built a leg from a modified LeRobot SO-101 ar
 
 For the foot, I imported the STEP file for the leader arm's handle and widened it so that it presses against the inside of a shoe and holds itself in place. Once the leg was complete, I ran movement tests, including a walking motion and kicking a ball.
 
+![The SO-101 based leg on a desk with its 3D printed foot, a widened version of the leader arm's handle, printed in green](./so101-printed-foot.jpg)
+
+<div class="grid gap-4 sm:grid-cols-3 sm:items-start">
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/so101-leg-walk-motion-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The SO-101 based leg in a sneaker, hanging from a desk and stepping through a walking motion"><source src="/videos/so101-leg-walk-motion.mp4" type="video/mp4" /></video>
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/so101-leg-ball-kick-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The SO-101 based leg in a sneaker kicking a basketball across the carpet"><source src="/videos/so101-leg-ball-kick.mp4" type="video/mp4" /></video>
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/so101-leg-fast-kick-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The SO-101 based leg swinging its sneaker through a fast kick"><source src="/videos/so101-leg-fast-kick.mp4" type="video/mp4" /></video>
+
+</div>
+
 ## Version 1.5
 
 I started the current leg in summer 2026. It uses RobStride actuators, and for V1.5 I designed modular shells that wrap around them, with integrated nut pockets and standardized mounting points for external covers, hard stops and other components. What began as a way to attach covers without modifying the structure underneath ended up making the leg noticeably stiffer than the previous design.

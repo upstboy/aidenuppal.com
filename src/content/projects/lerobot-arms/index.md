@@ -32,7 +32,21 @@ The task I chose was to pick up a yellow Lego brick and place it into a bowl. I 
 
 I recorded 50 episodes to start, but the camera kept timing out in the middle of recordings. Lowering the camera quality made it happen less often, and when a crash did happen, I reran the command with the resume flag so that no data was lost.
 
-I trained an ACT policy on those 50 episodes, and the results were mixed. The arm got close to the brick but kept returning to its resting position and trying again. I realized my mistake was that I had recorded myself moving the arm back to the resting position in every episode. The shadows on the table were also large, so I added contrast by placing a white sheet over the table and adding more lighting.
+To record an episode, I moved the leader arm, and the follower arm copied it. After recording, I could replay each episode from the camera's point of view in Rerun.
+
+<div class="grid gap-4 sm:grid-cols-2 sm:items-start">
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/arms-teleop-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The leader arm on the left of the table and the follower arm on the right picking up the yellow brick near the bowl"><source src="/videos/arms-teleop.mp4" type="video/mp4" /></video>
+
+![A recorded episode open in Rerun, showing the camera view of the arm reaching toward the yellow brick next to the bowl](./rerun-episode.jpg)
+
+</div>
+
+I trained an ACT policy on those 50 episodes, and the results were mixed. The arm got close to the brick but kept returning to its resting position and trying again.
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/arms-brick-run-poster.jpg" class="mx-auto w-full max-w-sm rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The SO-101 arm reaching toward the yellow brick next to the bowl on the dark table, then pulling back and trying again"><source src="/videos/arms-brick-run.mp4" type="video/mp4" /></video>
+
+I realized my mistake was that I had recorded myself moving the arm back to the resting position in every episode. The shadows on the table were also large, so I added contrast by placing a white sheet over the table and adding more lighting.
 
 After those changes, I recorded 100 new episodes and trained the policy again. This time there was a clear improvement: the arm got within a few inches of the brick, off in only one direction, and moved toward the bowl to drop it.
 
