@@ -7,6 +7,7 @@ tags: [robotics, 3d-printing, actuators]
 cover: ./cover-collage.jpg
 coverAlt: The orange robot leg on its test stand next to the full CAD model of the leg
 coverVideo: /videos/leg-kick-cad.mp4 # real kick next to the CAD assembly moving through the same kick
+headerVideo: true
 featured: true
 pinned: true
 order: 1

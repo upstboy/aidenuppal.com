@@ -15,7 +15,9 @@ export async function getStaticPaths() {
 
 const { project } = Astro.props;
 const { Content } = await render(project);
-const { title, summary, date, updated, status, tags, cover, coverAlt, coverPosition, coverVideo, repo, demo } = project.data;
+const { title, summary, date, updated, status, tags, cover, coverAlt, coverPosition, coverVideo: cardVideo, headerVideo, repo, demo } = project.data;
+// The card thumbnail always plays the cover video; the page header only does when the body does not repeat that clip.
+const coverVideo = headerVideo ? cardVideo : undefined;
 const relatedPosts = (await getPosts()).filter((p) => p.data.project?.id === project.id);
 ---
 
