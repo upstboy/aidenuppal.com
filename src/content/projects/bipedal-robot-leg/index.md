@@ -27,6 +27,12 @@ I started the current leg in summer 2026. It uses RobStride actuators, and for V
 
 The shells are now octagonal. The flat faces give better contact with the parts they mount to and make it easier to screw components in.
 
+This is the V1.5 half leg during a gravity test.
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/leg-gravity-test-poster.jpg" class="mx-auto w-full max-w-sm rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The V1.5 half leg with black actuator shells on the test stand, filmed during a gravity test">
+  <source src="/videos/leg-gravity-test.mp4" type="video/mp4" />
+</video>
+
 ![The V1.5 leg partially assembled on the test stand, with the black octagonal shells around the actuators](./v15-partially-assembled.jpg)
 
 This is the full leg on the test stand, along with a short clip of it swinging from the hip.
@@ -62,6 +68,20 @@ I wrote the control code in Rust. It runs the motors in MIT control mode and com
 ## Testing
 
 Early on, I needed a more stable setup for testing. Rather than buying a test rig, I repurposed my younger brother's bike stand, designed a 3D-printed balancing piece for it, and used a gym weight as a counterweight.
+
+On the stand, I tested the leg moving through several motions, as well as a fast kick using a single motor.
+
+<div class="grid gap-4 sm:grid-cols-2 sm:items-start">
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/leg-multi-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The full orange leg on the test stand moving at the hip, knee and ankle">
+  <source src="/videos/leg-multi.mp4" type="video/mp4" />
+</video>
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/leg-fast-kick-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The foot kicking a soccer ball, driven by a single motor">
+  <source src="/videos/leg-fast-kick.mp4" type="video/mp4" />
+</video>
+
+</div>
 
 ## What went wrong
 

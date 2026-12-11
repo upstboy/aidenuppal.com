@@ -26,6 +26,12 @@ Each leg only has the sensors that commercial knee exoskeletons use: the encoder
 
 Before anyone wears it, the controller is developed and tested in a simulator. The simulator plays back different movements, scores the controller against both goals and injects faults such as dropped CAN messages, frozen sensors and overheating motors to check that the exoskeleton fails safely. The control code itself never talks to hardware directly, so switching from the simulator to the real motors is a configuration change rather than a rewrite.
 
+This recording is from the dashboard I use to monitor the project. It replays simulated walking, stair climbing and standing up from a chair. The stick figure shows the leg, and the table next to it shows whether each foot is on the ground, the controller's guess, the knee angle, the torque the knee needs, the torque the motor gives and how much the muscle load changes. The charts below show the same torques and knee angle over the whole movement.
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/exo-dashboard-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The exoskeleton dashboard replaying simulated walking, stair climbing and standing up, with live readings of knee angle, needed torque and motor torque, and charts of torque over time">
+  <source src="/videos/exo-dashboard.mp4" type="video/mp4" />
+</video>
+
 ## Test bench
 
 To test the actuator by hand, I mounted an RS03 on the same bike stand I use for the robot leg, with a 3D printed mount and a lever arm attached to aluminum extrusion. End stops limit the arm to 119 degrees of travel, and the torque is capped in software well below the motor's peak. The bench test is set up so that the motor pushes in whichever direction I move the lever, which will let me measure how quickly the assistance starts and stops before moving on to a worn prototype.
