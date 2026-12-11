@@ -17,21 +17,9 @@ This leg is part of a larger project. The full robot I want to build is a humano
 
 ## Where it started
 
-Before this leg, in summer 2025, I built a leg from a modified LeRobot SO-101 arm using the 12V Feetech STS3215 servos. I had seen other designs online, but I chose a different direction by reversing the mounting of the 3D-printed piece on the 2nd and 5th servos. This gave the knee a mechanical lock, allowing the leg to stand without bending the other way or requiring the servo to hold torque the entire time.
+Before this leg, in summer 2025, I built a leg from a modified LeRobot SO-101 arm for my first humanoid prototype. The full story of that leg is on the [LeRobot humanoid](/projects/lerobot-humanoid/) page.
 
-For the foot, I imported the STEP file for the leader arm's handle and widened it so that it presses against the inside of a shoe and holds itself in place. Once the leg was complete, I ran movement tests, including a walking motion and kicking a ball.
-
-![The SO-101 based leg on a desk with its 3D printed foot, a widened version of the leader arm's handle, printed in green](./so101-printed-foot.jpg)
-
-<div class="grid gap-4 sm:grid-cols-3 sm:items-start">
-
-<video autoplay loop muted playsinline preload="metadata" poster="/videos/so101-leg-walk-motion-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The SO-101 based leg in a sneaker, hanging from a desk and stepping through a walking motion"><source src="/videos/so101-leg-walk-motion.mp4" type="video/mp4" /></video>
-
-<video autoplay loop muted playsinline preload="metadata" poster="/videos/so101-leg-ball-kick-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The SO-101 based leg in a sneaker kicking a basketball across the carpet"><source src="/videos/so101-leg-ball-kick.mp4" type="video/mp4" /></video>
-
-<video autoplay loop muted playsinline preload="metadata" poster="/videos/so101-leg-fast-kick-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The SO-101 based leg swinging its sneaker through a fast kick"><source src="/videos/so101-leg-fast-kick.mp4" type="video/mp4" /></video>
-
-</div>
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/so101-leg-ball-kick-poster.jpg" class="mx-auto w-full max-w-xs rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The SO-101 based leg in a sneaker kicking a basketball across the carpet"><source src="/videos/so101-leg-ball-kick.mp4" type="video/mp4" /></video>
 
 ## Version 1.5
 

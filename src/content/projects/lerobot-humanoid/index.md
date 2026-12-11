@@ -26,7 +26,19 @@ Rather than copying the leg designs I had seen online, I reversed the mounting o
 
 </div>
 
-The leg is covered in more detail on the [bipedal robot leg](/projects/bipedal-robot-leg/) page, since it is where that project started.
+Once the leg was complete, I ran movement tests, including a walking motion and kicking a ball.
+
+<div class="grid gap-4 sm:grid-cols-3 sm:items-start">
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/so101-leg-walk-motion-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The SO-101 based leg in a sneaker, hanging from a desk and stepping through a walking motion"><source src="/videos/so101-leg-walk-motion.mp4" type="video/mp4" /></video>
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/so101-leg-ball-kick-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The SO-101 based leg in a sneaker kicking a basketball across the carpet"><source src="/videos/so101-leg-ball-kick.mp4" type="video/mp4" /></video>
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/so101-leg-fast-kick-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The SO-101 based leg swinging its sneaker through a fast kick"><source src="/videos/so101-leg-fast-kick.mp4" type="video/mp4" /></video>
+
+</div>
+
+This leg was the starting point for my [bipedal robot leg](/projects/bipedal-robot-leg/) project.
 
 ## Body
 
