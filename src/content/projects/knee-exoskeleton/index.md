@@ -4,9 +4,9 @@ summary: A partial-assist knee exoskeleton powered by two RobStride RS03 actuato
 date: 2026-08-23
 status: in-progress
 tags: [robotics, exoskeleton, actuators, 3d-printing]
-cover: ./rs03-test-bench.jpg
-coverAlt: A RobStride RS03 actuator mounted on a bike stand with a green 3D printed mount and lever arm, next to its power supply
-coverPosition: center 40%
+cover: ./cover-collage.jpg
+coverAlt: The RS03 actuator test bench on a bike stand next to the exoskeleton dashboard replaying a simulated walk, with knee torque and knee angle charts
+coverVideo: /videos/exo-cover.mp4 # test bench photo next to the dashboard replaying a simulated walk
 featured: false
 ---
 
