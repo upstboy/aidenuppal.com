@@ -1,11 +1,11 @@
-// Site-wide settings. Everything marked TODO is placeholder text to replace.
+// Site-wide settings.
 export const SITE = {
   title: 'Aiden Uppal',
   author: 'Aiden Uppal',
   url: 'https://aidenuppal.com',
 
   // Used for <meta description> and link previews. Keep it to one plain sentence.
-  description: 'Projects and notes from Aiden Uppal, mostly robots and microcontrollers.', // TODO
+  description: 'Projects and notes from Aiden Uppal, mostly robots and microcontrollers.',
 
   // Home page intro. Write it the way you would say it out loud.
   hero: {
@@ -15,14 +15,14 @@ export const SITE = {
       { text: "Hey, I'm Aiden.", lang: 'en' },
       { text: '你好，我叫乌博德', lang: 'zh-CN' },
     ],
-    text: 'I like building robots and messing around with microcontrollers. This is where I keep track of my projects and write about other things now and then.', // TODO
+    text: 'I like building robots and messing around with microcontrollers. This is where I keep track of my projects and write about other things now and then.',
   },
 
   // Set any link to an empty string to hide it from the footer and About page.
   social: {
     github: 'https://github.com/upstboy',
     email: 'mailto:hello@aidenuppal.com', // forwards to Gmail via Cloudflare Email Routing
-    linkedin: '', // TODO: e.g. https://www.linkedin.com/in/your-handle
+    linkedin: '',
     youtube: '',
   },
 
