@@ -69,7 +69,9 @@ I wrote the control code in Rust. It runs the motors in MIT control mode and com
 
 Early on, I needed a more stable setup for testing. Rather than buying a test rig, I repurposed my younger brother's bike stand, designed a 3D-printed balancing piece for it, and used a gym weight as a counterweight.
 
-On the stand, I tested the leg moving through several motions, shown at the top of this page, as well as a fast kick using a single motor, which appears in the comparison at the end.
+On the stand, I tested the leg moving through several motions, shown at the top of this page, as well as a fast kick using a single motor.
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/leg-fast-kick-poster.jpg" class="mx-auto w-full max-w-sm rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The foot kicking a soccer ball, driven by a single motor"><source src="/videos/leg-fast-kick.mp4" type="video/mp4" /></video>
 
 ## What went wrong
 
@@ -93,6 +95,4 @@ The next version incorporates sheet metal to improve the leg's rigidity while re
 
 ## Where it started
 
-Before this leg, in summer 2025, I built a leg from a modified LeRobot SO-101 arm for my first humanoid prototype. The full story of that leg is on the [LeRobot humanoid](/projects/lerobot-humanoid/) page. Here is that first leg kicking a ball next to the current leg doing the same.
-
-<video autoplay loop muted playsinline preload="metadata" poster="/videos/leg-then-now-poster.jpg" class="mx-auto w-full max-w-2xl rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="Side by side: on the left, the 2025 SO-101 leg in a sneaker kicking a basketball; on the right, the 2026 V1.5 leg kicking a soccer ball"><source src="/videos/leg-then-now.mp4" type="video/mp4" /></video>
+Before this leg, in summer 2025, I built a leg from a modified LeRobot SO-101 arm for my first humanoid prototype. The full story of that leg is on the [LeRobot humanoid](/projects/lerobot-humanoid/) page.
