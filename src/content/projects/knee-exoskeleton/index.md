@@ -8,6 +8,7 @@ cover: ./cover-collage.jpg
 coverAlt: The RS03 actuator test bench on a bike stand next to the exoskeleton dashboard replaying a simulated walk, with knee torque and knee angle charts
 coverVideo: /videos/exo-cover.mp4 # test bench photo next to the dashboard replaying a simulated walk
 featured: false
+order: 2
 ---
 
 ## Overview

@@ -22,6 +22,7 @@ const projects = defineCollection({
       demo: z.string().url().optional(),
       featured: z.boolean().default(false), // show on the home page
       pinned: z.boolean().default(false), // always listed first
+      order: z.number().optional(), // explicit position; lower comes first, ahead of unordered projects
       draft: z.boolean().default(false), // hidden in production builds
     }),
 });

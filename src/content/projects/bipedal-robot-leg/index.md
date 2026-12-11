@@ -9,6 +9,7 @@ coverAlt: The orange robot leg on its test stand next to the full CAD model of t
 coverVideo: /videos/leg-kick-cad.mp4 # real kick next to the CAD assembly moving through the same kick
 featured: true
 pinned: true
+order: 1
 ---
 
 ## Overview

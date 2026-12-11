@@ -9,6 +9,7 @@ coverAlt: The Open Duck Mini robot standing on a desk, next to a clip of it walk
 coverVideo: /videos/duck-cover.mp4 # photo next to the walking clip
 repo: https://github.com/apirrone/Open_Duck_Mini
 featured: true
+order: 3
 ---
 
 ## Overview
