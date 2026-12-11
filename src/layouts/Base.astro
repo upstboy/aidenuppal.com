@@ -54,5 +54,20 @@ const ogImage = image ? new URL(image, Astro.site) : undefined;
       <slot />
     </main>
     <Footer />
+    <!-- Every video loops: force the attribute, and restart any video that still reaches its end. -->
+    <script is:inline>
+      (() => {
+        const restart = (e) => {
+          const v = e.target;
+          if (!(v instanceof HTMLVideoElement)) return;
+          v.currentTime = 0;
+          v.play().catch(() => {});
+        };
+        const fix = () => document.querySelectorAll('video').forEach((v) => { v.loop = true; });
+        document.addEventListener('ended', restart, true);
+        fix();
+        document.addEventListener('DOMContentLoaded', fix);
+      })();
+    </script>
   </body>
 </html>
