@@ -28,13 +28,7 @@ The Open Duck Mini is a miniature BDX Droid. I built one to learn more about the
 
 To get it walking, I connected the Raspberry Pi to tnkr.ai and ran the calibration scripts through the website. Once the servos were calibrated, I ran a pretrained walking policy and the robot was able to walk.
 
-Here it is walking across the floor with the pretrained policy.
-
 <video autoplay loop muted playsinline preload="metadata" poster="/videos/duck-walk-poster.jpg" class="mx-auto w-full max-w-sm rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The Open Duck Mini walking away across a wood floor and turning"><source src="/videos/duck-walk.mp4" type="video/mp4" /></video>
-
-## Status
-
-The robot is walking. My next step is to learn MuJoCo so that I can train it to do a different movement rather than relying only on the pretrained policy.
 
 ## What's next
 

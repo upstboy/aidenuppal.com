@@ -16,7 +16,7 @@ During the summer of 2025, I built my first humanoid prototype from LeRobot part
 
 ## Legs
 
-Rather than copying the leg designs I had seen online, I reversed the mounting of the 3D printed piece on the 2nd and 5th servos. This gave the knee a mechanical lock, which allows the leg to stand without bending the other way or requiring the servo to hold torque the entire time. For the foot, I imported the STEP file for the leader arm's handle and widened it so that it presses against the inside of a shoe and holds itself in place. Here is the printed foot, and the leg moving on a stand with it attached.
+Rather than copying the leg designs I had seen online, I reversed the mounting of the 3D printed piece on the 2nd and 5th servos. This gave the knee a mechanical lock, which allows the leg to stand without bending the other way or requiring the servo to hold torque the entire time. For the foot, I imported the STEP file for the leader arm's handle and widened it so that it presses against the inside of a shoe and holds itself in place.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
@@ -52,8 +52,6 @@ I could have 3D printed a torso, but aside from a sleeker look there would have 
 
 </div>
 
-These clips show the arms moving with the shirt on, and one arm moving while the body lies on the floor.
-
 <div class="grid gap-4 sm:grid-cols-3 sm:items-start">
 
 <video autoplay loop muted playsinline preload="metadata" poster="/videos/humanoid-arms-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The humanoid in its SpongeBob shirt moving both arms on a desk, with a snack held in one claw"><source src="/videos/humanoid-arms.mp4" type="video/mp4" /></video>
@@ -63,8 +61,6 @@ These clips show the arms moving with the shirt on, and one arm moving while the
 <video autoplay loop muted playsinline preload="metadata" poster="/videos/humanoid-arm-floor-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The blue bin body lying on the carpet while one of its arms moves its claw"><source src="/videos/humanoid-arm-floor.mp4" type="video/mp4" /></video>
 
 </div>
-
-The body on the floor, with the legs and arms attached.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
@@ -77,8 +73,6 @@ The body on the floor, with the legs and arms attached.
 Another version used a clear bin as the torso, with an Ohbot head mounted on top.
 
 ![The humanoid torso made from a clear bin, with an Ohbot head on top and an orange SO-101 arm on each side](./humanoid-clear-bin.jpg)
-
-Here I am with the finished prototype.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 

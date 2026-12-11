@@ -41,4 +41,4 @@ To test the actuator by hand, I mounted an RS03 on the same bike stand I use for
 
 ## Safety
 
-Because this is worn by a person, safety comes first. The motors switch themselves off if they stop receiving commands, the software limits torque, speed and joint angle, and any fault ramps the assistance down to zero. A hardware emergency stop that physically cuts motor power is required whenever someone wears it. An unpowered RS03 can be back-driven, so the knee goes limp rather than locking, which means the wearer must always be able to stand without assistance.
+The motors switch themselves off if they stop receiving commands, the software limits torque, speed and joint angle, and any fault ramps the assistance down to zero. A hardware emergency stop that physically cuts motor power is required whenever someone wears it. An unpowered RS03 can be back-driven, so the knee goes limp rather than locking, which means the wearer must always be able to stand without assistance.
