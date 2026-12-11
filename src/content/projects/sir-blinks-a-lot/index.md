@@ -6,6 +6,7 @@ status: done
 tags: [robotics, ai, python]
 cover: ./trivia.jpg
 coverAlt: Sir Blinks-a-Lot, a blue robot head with googly eyes and a yellow hat, next to a laptop showing a trivia question
+coverVideo: /videos/sir-blinks-cover.mp4
 repo: https://github.com/upstboy/robot_character
 featured: false
 ---

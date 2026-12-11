@@ -4,9 +4,9 @@ summary: A Raspberry Pi collar that watches what my dog is doing and speaks for 
 date: 2024-07-09
 status: done
 tags: [raspberry-pi, ai, python]
-cover: ./road-closed.jpg
-coverAlt: My golden retriever on a leash, looking at a road closed sign on a walk
-coverPosition: center 60%
+cover: ./cover-collage.jpg
+coverAlt: My golden retriever looking at a road closed sign, next to a clip of the collar talking on a walk
+coverVideo: /videos/collar-cover.mp4 # photo next to the walk clip
 repo: https://github.com/upstboy/Talking-Dog-Collar
 featured: false
 ---

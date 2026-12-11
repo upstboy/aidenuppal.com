@@ -4,8 +4,9 @@ summary: My first humanoid prototype, built from LeRobot SO-101 arms, modified S
 date: 2025-06-01
 status: done
 tags: [robotics, lerobot, humanoid, 3d-printing]
-cover: ./humanoid-bin-body.jpg
-coverAlt: The humanoid prototype with a blue bin as its body, SO-101 arms and legs, standing in sneakers
+cover: ./cover-collage.jpg
+coverAlt: The humanoid prototype with a blue bin as its body standing in sneakers, next to a clip of one of its legs kicking a basketball
+coverVideo: /videos/humanoid-cover.mp4 # photo next to the leg kick clip
 featured: false
 ---
 

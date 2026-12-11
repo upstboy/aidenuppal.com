@@ -6,6 +6,7 @@ status: done
 tags: [robotics, machine-learning, lerobot, 3d-printing]
 cover: ./arm-grabbing-bottle.jpg
 coverAlt: An orange SO-101 arm reaching across a table and grabbing a small bottle
+coverVideo: /videos/lerobot-arm-pick.mp4
 featured: false
 ---
 
