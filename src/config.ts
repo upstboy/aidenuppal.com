@@ -9,7 +9,12 @@ export const SITE = {
 
   // Home page intro. Write it the way you would say it out loud.
   hero: {
-    heading: "Hey, I'm Aiden.", // TODO
+    heading: "Hey, I'm Aiden.",
+    // The heading cycles through these greetings, like Apple's "hello" screen.
+    greetings: [
+      { text: "Hey, I'm Aiden.", lang: 'en' },
+      { text: '你好，我叫乌博德', lang: 'zh-CN' },
+    ],
     text: 'I like building robots and messing around with microcontrollers. This is where I keep track of my projects and write about other things now and then.', // TODO
   },
 

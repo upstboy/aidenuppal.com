@@ -35,15 +35,11 @@ This is the V1.5 half leg during a gravity test.
 
 ![The V1.5 leg partially assembled on the test stand, with the black octagonal shells around the actuators](./v15-partially-assembled.jpg)
 
-This is the full leg on the test stand, along with a short clip of it swinging from the hip.
+This is the full leg on the test stand.
 
-<div class="grid gap-4 sm:grid-cols-2 sm:items-start">
+<div class="mx-auto max-w-sm">
 
 ![The full orange leg hanging from the test stand, from the hip down to the foot](./full-leg.jpg)
-
-<video autoplay loop muted playsinline preload="metadata" poster="/videos/leg-swing-poster.jpg" class="mt-[1.25em] w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The full leg swinging forward and back on the test stand">
-  <source src="/videos/leg-swing.mp4" type="video/mp4" />
-</video>
 
 </div>
 
@@ -69,9 +65,7 @@ I wrote the control code in Rust. It runs the motors in MIT control mode and com
 
 Early on, I needed a more stable setup for testing. Rather than buying a test rig, I repurposed my younger brother's bike stand, designed a 3D-printed balancing piece for it, and used a gym weight as a counterweight.
 
-On the stand, I tested the leg moving through several motions, shown at the top of this page, as well as a fast kick using a single motor.
-
-<video autoplay loop muted playsinline preload="metadata" poster="/videos/leg-fast-kick-poster.jpg" class="mx-auto w-full max-w-sm rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The foot kicking a soccer ball, driven by a single motor"><source src="/videos/leg-fast-kick.mp4" type="video/mp4" /></video>
+On the stand, I tested the leg moving through several motions, shown at the top of this page, as well as a fast kick using a single motor, shown in the cover video at the top.
 
 ## What went wrong
 
