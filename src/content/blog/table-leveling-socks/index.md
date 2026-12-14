@@ -16,7 +16,7 @@ My CNC machine sits on a Little Giant MT1 table in my garage, and because the ga
 
 ## How it works
 
-The sock had two jobs: reduce slipping and make leveling easy. To improve grip, I added a small TPU insert at the base, printed at 100% infill so that it would not compress under the weight of the table. I also left an opening in the side of the sock so that L-shaped inserts can be slid in to level each leg independently.
+The sock had two jobs: reduce slipping and make leveling easy. To improve grip, I added a small TPU insert at the base, printed at 100% infill so it wouldn't compress under the weight of the table. I also left an opening in the side of the sock so that L-shaped inserts can be slid in to level each leg independently.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
@@ -30,4 +30,4 @@ The socks are printed in PETG-CF, the grip inserts are printed in TPU 95A, and b
 
 ## Testing
 
-Without any socks, the table rocked about 1/8". After adding socks to all four legs and 1/8" spacers to two of them, there was no rocking at all. I have not done continuous load testing yet, but because the spacers and socks were printed at a high infill, I expect them to hold up. If that changes, I will update this post with a new iteration.
+Without any socks, the table rocked about 1/8". After adding socks to all four legs and 1/8" spacers to two of them, there was no rocking at all. I haven't done continuous load testing yet, but because the spacers and socks were printed at a high infill, I expect them to hold up. If that changes, I'll update this post with a new iteration.

@@ -13,7 +13,7 @@ order: 2
 
 ## Overview
 
-This is a knee exoskeleton that assists both knees, with one RobStride RS03 actuator at each knee. It is a partial-assist device, which means it shares the load with the wearer's own muscles rather than replacing them. I am designing it to be open source, parametric so that parts can be resized to fit a specific person, and mostly 3D printed. I am also building it as my science fair project.
+This is a knee exoskeleton that assists both knees, with one RobStride RS03 actuator at each knee. It's a partial-assist device, which means it shares the load with the wearer's own muscles rather than replacing them. I'm designing it to be open source, parametric so that parts can be resized to fit a specific person, and mostly 3D printed. It's also my science fair project.
 
 ## Goals
 
@@ -25,7 +25,7 @@ Each leg only has the sensors that commercial knee exoskeletons use: the encoder
 
 ## Simulation
 
-Before anyone wears it, the controller is developed and tested in a simulator. The simulator plays back different movements, scores the controller against both goals and injects faults such as dropped CAN messages, frozen sensors and overheating motors to check that the exoskeleton fails safely. The control code itself never talks to hardware directly, so switching from the simulator to the real motors is a configuration change rather than a rewrite.
+Before anyone wears it, I develop and test the controller in a simulator. The simulator plays back different movements, scores the controller against both goals and injects faults such as dropped CAN messages, frozen sensors and overheating motors to check that the exoskeleton fails safely. The control code itself never talks to hardware directly, so switching from the simulator to the real motors is a configuration change rather than a rewrite.
 
 This recording is from the dashboard I use to monitor the project. It replays simulated walking, stair climbing and standing up from a chair. The stick figure shows the leg, and the table next to it shows whether each foot is on the ground, the controller's guess, the knee angle, the torque the knee needs, the torque the motor gives and how much the muscle load changes. The charts below show the same torques and knee angle over the whole movement.
 

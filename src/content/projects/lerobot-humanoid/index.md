@@ -16,7 +16,7 @@ During the summer of 2025, I built my first humanoid prototype from LeRobot part
 
 ## Legs
 
-Rather than copying the leg designs I had seen online, I reversed the mounting of the 3D printed piece on the 2nd and 5th servos. This gave the knee a mechanical lock, which allows the leg to stand without bending the other way or requiring the servo to hold torque the entire time. For the foot, I imported the STEP file for the leader arm's handle and widened it so that it presses against the inside of a shoe and holds itself in place.
+Instead of copying the leg designs I'd seen online, I reversed the mounting of the 3D printed piece on the 2nd and 5th servos. This gave the knee a mechanical lock, which allows the leg to stand without bending the other way or requiring the servo to hold torque the entire time. For the foot, I imported the STEP file for the leader arm's handle and widened it so that it presses against the inside of a shoe and holds itself in place.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
@@ -42,7 +42,7 @@ This leg was the starting point for my [bipedal robot leg](/projects/bipedal-rob
 
 ## Body
 
-I could have 3D printed a torso, but aside from a sleeker look there would have been little advantage. Instead, I used an off-the-shelf rectangular bin. Because it is injection molded, it is stronger than a printed part and barely stretches under the pull of the arms. To give it some personality, I measured the body and put a SpongeBob shirt on it.
+I could have 3D printed a torso, but aside from a sleeker look there would have been little advantage. Instead, I used an off-the-shelf rectangular bin. Because it's injection molded, it's stronger than a printed part and barely stretches under the pull of the arms. To give it some personality, I measured the body and put a SpongeBob shirt on it.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
@@ -88,4 +88,4 @@ For record and replay and teleoperation, I used phosphobot's software. I ran int
 
 ## What I learned
 
-While experimenting with the legs, I noticed that phosphobot refuses to run unless every motor is connected, even though record and replay should work with whatever servos are present. A real robot should not stop completely because a single motor fails. This made me realize how important it is for a robot to keep working toward its objective, even after it has been damaged.
+While experimenting with the legs, I noticed that phosphobot refuses to run unless every motor is connected, even though record and replay should work with whatever servos are present. A real robot shouldn't just stop because one motor dies, so I want my own robots to keep going even when something breaks.

@@ -10,15 +10,15 @@ Overall, the assembly went well, but I ran into a few problems along the way.
 
 ## Charging
 
-At first, the robot was not charging properly, so it would die quickly and power off. It turned out that it can only be charged with a USB-C to USB-A charger, not USB-C to USB-C.
+At first, the robot wasn't charging properly, so it would die quickly and power off. It turned out that it can only be charged with a USB-C to USB-A charger, not USB-C to USB-C.
 
 ## The switches
 
-The switches did not work initially. The cause was mainly a wiring problem, but I had to do some debugging to confirm it. This helped me realize how important those switches are for the robot to walk properly, which is something I can take inspiration from in my own builds.
+The switches didn't work at first. It was mostly a wiring problem, but it took some debugging to be sure. I didn't realize how much the robot relies on those switches to walk.
 
 ## The SD card
 
-At one point my SD card started failing, so I had to replace it. I learned that swapping the SD card is not easy on this robot, so I designed a mod for it: a back head that mounts the Raspberry Pi with external cable management for the larger cables. It keeps the camera cable in place and leaves room to run an HDMI cable as well.
+At one point my SD card started failing, so I had to replace it. I learned that swapping the SD card isn't easy on this robot, so I designed a mod for it: a back head that mounts the Raspberry Pi with external cable management for the larger cables. It keeps the camera cable in place and leaves room to run an HDMI cable as well.
 
 ## Next
 

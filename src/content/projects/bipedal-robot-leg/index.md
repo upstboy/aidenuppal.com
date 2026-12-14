@@ -15,7 +15,7 @@ order: 1
 
 ## Overview
 
-This leg is part of a larger project. The full robot I want to build is a humanoid with a tail, inspired by Shin Godzilla's fifth form. I have gone through roughly 14 major iterations of this leg, not counting the SO-101 leg, and I am currently on version 1.5.
+This leg is part of a larger project. The full robot I want to build is a humanoid with a tail, inspired by Shin Godzilla's fifth form. I've gone through roughly 14 major iterations of this leg, not counting the SO-101 leg, and the current leg is V1.5.
 
 <video autoplay loop muted playsinline preload="metadata" poster="/videos/leg-multi-poster.jpg" class="mx-auto w-full max-w-sm rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The full orange leg on the test stand moving at the hip, knee and ankle">
   <source src="/videos/leg-multi.mp4" type="video/mp4" />
@@ -23,7 +23,7 @@ This leg is part of a larger project. The full robot I want to build is a humano
 
 ## Version 1.5
 
-I started the current leg in summer 2026. It uses RobStride actuators, and for V1.5 I designed modular shells that wrap around them, with integrated nut pockets and standardized mounting points for external covers, hard stops and other components. What began as a way to attach covers without modifying the structure underneath ended up making the leg noticeably stiffer than the previous design.
+I started the current leg in summer 2026. It uses RobStride actuators, and for V1.5 I designed modular shells that wrap around them, with integrated nut pockets and standardized mounting points for external covers, hard stops and other components. I made them so I could attach covers without changing the structure underneath, but they also made the leg a lot stiffer than the last design.
 
 The shells are now octagonal. The flat faces give better contact with the parts they mount to and make it easier to screw components in.
 
@@ -63,7 +63,7 @@ I wrote the control code in Rust. It runs the motors in MIT control mode and com
 
 ## Testing
 
-Early on, I needed a more stable setup for testing. Rather than buying a test rig, I repurposed my younger brother's bike stand, designed a 3D-printed balancing piece for it, and used a gym weight as a counterweight.
+Early on, I needed a more stable setup for testing. Instead of buying a test rig, I used my younger brother's bike stand, designed a 3D-printed balancing piece for it, and used a gym weight as a counterweight.
 
 On the stand, I tested the leg moving through several motions, as well as a fast kick using a single motor.
 
@@ -77,11 +77,11 @@ On the stand, I tested the leg moving through several motions, as well as a fast
 
 ## What went wrong
 
-The first break was the V1 shell. The V2 shells are much stronger.
+The first break was the first version of the shells. The V2 shells on the current V1.5 leg are much stronger.
 
 ![The broken shell, with the printed layers torn apart along one side](./broken-shell.jpg)
 
-The second break happened during a hard movement, when the nut block split in two because its geometry lacked the reinforcement to resist bending. Despite this failure, the shells stayed intact. The break encouraged me to reconsider how forces are distributed through the leg and how individual parts can be reinforced without adding unnecessary weight.
+The second break happened during a hard movement, when the nut block split in two because its geometry lacked the reinforcement to resist bending. The shells held up fine though. After that break I started paying more attention to where the forces actually go in the leg, and how to make parts stronger without making them heavier.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
@@ -93,7 +93,7 @@ The second break happened during a hard movement, when the nut block split in tw
 
 ## What's next
 
-The next version incorporates sheet metal to improve the leg's rigidity while reducing its weight.
+The next version adds sheet metal to make the leg stiffer and lighter.
 
 ## Where it started
 

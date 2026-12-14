@@ -13,7 +13,7 @@ featured: false
 
 ## Overview
 
-The idea for this project came from a walk with my dad and our dog. We ran into my friend's mom, and when my dog rushed toward her to say hello, she got scared, stepped back and fell. Many people are afraid of dogs because they do not understand what the dog is thinking, so I wanted to build something that could tell them.
+The idea for this project came from a walk with my dad and our dog. We ran into my friend's mom, and when my dog rushed toward her to say hello, she got scared, stepped back and fell. Many people are afraid of dogs because they don't understand what the dog is thinking, so I wanted to build something that could tell them.
 
 The collar uses a camera to watch what the dog is doing and what is around him. An AI model then writes what he would probably say, such as "I'm so happy to see you!", and a speaker on the collar says it out loud.
 
@@ -43,9 +43,9 @@ The hardest problem was latency. While one frame is being processed, more frames
 
 ## What went wrong
 
-At first, the AI sounded far too formal. Dogs do not say things like "I am currently experiencing excitement," so I wrote a custom prompt that produced more natural, enthusiastic lines.
+At first, the AI sounded far too formal. Dogs don't say things like "I am currently experiencing excitement," so I wrote a custom prompt that produced more natural, enthusiastic lines.
 
-The camera was the other challenge. My dog is a large golden retriever, and his fur kept getting in the way. A single camera on the collar also could not see much once he moved from sitting to walking. I solved this by moving the Pi and camera to the person walking him while keeping the speaker on the collar, which preserved the illusion that the dog was the one talking.
+The camera was the other challenge. My dog is a large golden retriever, and his fur kept getting in the way. A single camera on the collar also couldn't see much once he moved from sitting to walking. I solved this by moving the Pi and camera to the person walking him while keeping the speaker on the collar, so it still sounded like the dog was the one talking.
 
 ## Results
 

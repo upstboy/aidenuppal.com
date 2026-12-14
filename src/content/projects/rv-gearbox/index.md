@@ -12,7 +12,7 @@ featured: false
 
 ## Overview
 
-A rotary vector (RV) gearbox is a type of speed reducer that combines two stages of reduction in one compact housing. In the first stage, a central sun gear on the motor shaft drives several planet gears, like a planetary gearbox. Each planet gear turns an eccentric crankshaft, and in the second stage, those crankshafts move one or more cycloidal discs in a small circle. As each disc wobbles, its lobes roll around a ring of pins, and the disc slowly rotates in the opposite direction, which turns the output. Because the load is shared across many lobes and pins at once, RV gearboxes can reach high reduction ratios while staying stiff, having very little backlash and handling shock loads well. This is why they are commonly used in the joints of industrial robot arms.
+An RV (rotary vector) gearbox fits two stages of reduction in one housing. The first stage works like a planetary gearbox: a sun gear on the motor shaft turns a few planet gears. Each planet gear turns a small crankshaft, and those crankshafts push one or more cycloidal discs around in a small circle. As a disc wobbles, its lobes roll around a ring of pins and the disc slowly turns the other way, which turns the output. The load is spread across a lot of lobes and pins at once, so RV gearboxes get big reductions while staying stiff, with almost no backlash, and they handle shock loads well. That's why industrial robot arms use them in their joints.
 
 In mine, the planetary stage and cycloidal stage together give a 40:1 reduction ratio in a small form factor. Everything is 3D printed except for the bearings and a set of small metal balls.
 

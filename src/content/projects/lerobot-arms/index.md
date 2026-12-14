@@ -12,7 +12,7 @@ featured: false
 
 ## Overview
 
-These are LeRobot SO-101 arms, a cheap, open-source entry point into robotics at around $100 per arm. Because the project was new and open source, there were a few hiccups, but the members of the LeRobot Discord were extremely helpful and software issues were usually fixed quickly.
+These are LeRobot SO-101 arms, a cheap, open-source entry point into robotics at around $100 per arm. Because the project was new and open source, there were a few hiccups, but the people on the LeRobot Discord were really helpful and software issues were usually fixed quickly.
 
 ## Build
 
@@ -48,6 +48,6 @@ I realized my mistake was that I had recorded myself moving the arm back to the 
 
 After those changes, I recorded 100 new episodes and trained the policy again. This time there was a clear improvement: the arm got within a few inches of the brick, off in only one direction, and moved toward the bowl to drop it.
 
-Recording episodes by hand was time-consuming, and if imitation learning could not fully handle a task this simple, I do not think it would be the best approach for more complex ones.
+Recording episodes by hand was time-consuming, and if imitation learning couldn't fully handle a task this simple, I don't think it's the best approach for harder ones.
 
 I later used these arms on my [LeRobot humanoid](/projects/lerobot-humanoid/).
