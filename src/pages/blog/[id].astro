@@ -48,7 +48,7 @@ const project = post.data.project ? await getEntry(post.data.project) : undefine
 
       {
         tags.length > 0 && (
-          <ul class="mt-5 flex flex-wrap gap-2">
+          <ul class="mt-5 flex flex-wrap gap-2" data-pagefind-ignore>
             {tags.map((t) => (
               <li>
                 <Tag tag={t} size="md" />

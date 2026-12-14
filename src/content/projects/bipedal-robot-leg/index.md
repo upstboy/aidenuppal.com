@@ -67,6 +67,14 @@ Early on, I needed a more stable setup for testing. Rather than buying a test ri
 
 On the stand, I tested the leg moving through several motions, as well as a fast kick using a single motor.
 
+<div class="grid gap-4 sm:grid-cols-2 sm:items-start">
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/leg-swing-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The full orange leg swinging back and forth on the test stand"><source src="/videos/leg-swing.mp4" type="video/mp4" /></video>
+
+<video autoplay loop muted playsinline preload="metadata" poster="/videos/leg-fast-kick-poster.jpg" class="w-full rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="The lower leg on the test stand doing a fast kick into a soccer ball"><source src="/videos/leg-fast-kick.mp4" type="video/mp4" /></video>
+
+</div>
+
 ## What went wrong
 
 The first break was the V1 shell. The V2 shells are much stronger.

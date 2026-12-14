@@ -10,8 +10,6 @@ coverPosition: center 40%
 
 My CNC machine sits on a Little Giant MT1 table in my garage, and because the garage floor is uneven, the table would rock. Metal spacers would have fixed the height difference, but they would also create metal-on-metal contact that could slip easily. Instead, I designed 3D printed "socks" that slide onto the L-shaped table legs and make it easy to level the table.
 
-![My CNC machine on the Little Giant table](./cnc.jpg)
-
 <video autoplay loop muted playsinline preload="metadata" poster="/videos/table-leveling-socks-poster.jpg" class="mx-auto w-full max-w-xl rounded-xl border border-zinc-200 dark:border-zinc-800" aria-label="CAD animation of the sock and leveling spacer assembling onto the table leg">
   <source src="/videos/table-leveling-socks.mp4" type="video/mp4" />
 </video>

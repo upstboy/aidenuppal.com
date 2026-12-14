@@ -68,7 +68,7 @@ const relatedPosts = (await getPosts()).filter((p) => p.data.project?.id === pro
 
       {
         tags.length > 0 && (
-          <ul class="mt-5 flex flex-wrap gap-2">
+          <ul class="mt-5 flex flex-wrap gap-2" data-pagefind-ignore>
             {tags.map((t) => (
               <li>
                 <Tag tag={t} size="md" />

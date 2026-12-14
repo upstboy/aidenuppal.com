@@ -42,7 +42,7 @@ const links = [
                   target={l.href.startsWith('mailto:') ? undefined : '_blank'}
                   class="text-zinc-600 hover:text-accent-strong dark:text-zinc-400 dark:hover:text-accent"
                 >
-                  {l.label} ↗
+                  {l.label}{l.href.startsWith('mailto:') ? '' : ' ↗'}
                 </a>
               </li>
             ))}
@@ -127,7 +127,6 @@ const links = [
           </>
         )
       }
-      <p>Alongside these, I am learning reinforcement learning and MuJoCo so that I can train robots in simulation.</p>
 
       <h2>Outside of robotics</h2>
       <p>
