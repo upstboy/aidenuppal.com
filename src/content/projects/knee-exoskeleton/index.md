@@ -5,8 +5,8 @@ date: 2026-08-23
 status: in-progress
 tags: [robotics, exoskeleton, actuators, 3d-printing]
 cover: ./cover-collage.jpg
-coverAlt: The RS03 actuator test bench on a bike stand next to the exoskeleton dashboard replaying a simulated walk, with knee torque and knee angle charts
-coverVideo: /videos/exo-cover.mp4 # test bench photo next to the dashboard replaying a simulated walk
+coverAlt: The first exoskeleton prototype, with green printed cuffs above and below the knee actuator, next to the dashboard replaying a simulated walk with knee torque and knee angle charts
+coverVideo: /videos/exo-cover.mp4 # prototype photo next to the dashboard replaying a simulated walk
 featured: false
 order: 2
 ---
@@ -14,6 +14,18 @@ order: 2
 ## Overview
 
 This is a knee exoskeleton that assists both knees, with one RobStride RS03 actuator at each knee. It is a partial-assist device, which means it shares the load with the wearer's own muscles rather than replacing them. I am designing it to be open source, parametric so that parts can be resized to fit a specific person, and mostly 3D printed. I am also building it as my science fair project.
+
+## First prototype
+
+The first prototype is now built. One printed cuff wraps around the thigh and another wraps around the lower leg, with the RS03 held between them at the knee in a printed mount. The actuator turns the lower cuff directly through a printed link, while hard stops on the mount limit how far that link can rotate. Both cuffs have slots along their edges for the straps.
+
+<div class="grid gap-4 sm:grid-cols-2 sm:items-start">
+
+![The assembled prototype standing on a bed, with the large thigh cuff at the top, the black RS03 actuator at the knee and the smaller cuff at the bottom](./first-prototype.jpg)
+
+![The printed mount around the RS03 without the lower link attached, with the metal output face of the actuator showing](./actuator-mount.jpg)
+
+</div>
 
 ## Goals
 
@@ -35,9 +47,23 @@ This recording is from the dashboard I use to monitor the project. It replays si
 
 ## Test bench
 
-To test the actuator by hand, I mounted an RS03 on the same bike stand I use for the robot leg, with a 3D printed mount and a lever arm attached to aluminum extrusion. End stops limit the arm to 119 degrees of travel, and the torque is capped in software well below the motor's peak. The bench test is set up so that the motor pushes in whichever direction I move the lever, which will let me measure how quickly the assistance starts and stops before moving on to a worn prototype.
+To test the actuator by hand, I mounted an RS03 on the same bike stand I use for the robot leg, with a 3D printed mount and a lever arm attached to aluminum extrusion. End stops limit the arm to 119 degrees of travel, and the torque is capped in software well below the motor's peak. The bench test is set up so that the motor pushes in whichever direction I move the lever, which will let me measure how quickly the assistance starts and stops before anyone wears the exoskeleton.
 
 ![The RS03 test bench on the bike stand, with the green printed mount and lever arm and a 48V power supply clamped beside it](./rs03-test-bench.jpg)
+
+## What went wrong
+
+The first break was one of the hard stops. Each one was a printed post held by a single bolt, and the post snapped off at its base and cracked the mount around the bolt. I replaced the posts with longer printed stops that are held at more than one point rather than by a single bolt.
+
+The second break was the link between the actuator and the lower cuff, which snapped straight across just below the actuator. The broken edge shows that the link was mostly hollow, with thin walls around sparse infill. Despite this failure, the new hard stops, which are the black parts in the second photo, stayed in place.
+
+<div class="grid gap-4 sm:grid-cols-2 sm:items-start">
+
+![The broken hard stop, with a bare bolt and cracked plastic where the post used to be, the other post still standing and the snapped piece lying behind the mount](./broken-hard-stop.jpg)
+
+![The snapped link, with the lower cuff on the left and the stub still bolted to the actuator on the right, next to the new black hard stops](./snapped-link.jpg)
+
+</div>
 
 ## Safety
 
