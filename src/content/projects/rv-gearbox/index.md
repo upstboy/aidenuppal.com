@@ -8,6 +8,7 @@ cover: ./gearbox-top.jpg
 coverAlt: The black 3D printed RV gearbox from above, its long output arm slowly sweeping across the floor
 coverVideo: /videos/rv-gearbox-cover.mp4
 featured: false
+order: 3
 ---
 
 ## Overview
