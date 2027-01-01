@@ -13,19 +13,19 @@ const isActive = (href: string) => path === href || path.startsWith(href);
 ---
 
 <header class="sticky top-0 z-40 border-b border-zinc-200/70 bg-white/80 backdrop-blur dark:border-zinc-800 dark:bg-zinc-950/80">
-  <div class="mx-auto flex h-14 w-full max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-    <a href="/" class="flex items-center gap-2 font-semibold tracking-tight">
-      <span class="inline-block size-2.5 rounded-full bg-accent" aria-hidden="true"></span>
+  <div class="mx-auto flex h-14 w-full max-w-6xl items-center justify-between gap-2 px-4 sm:gap-4 sm:px-6 lg:px-8">
+    <a href="/" class="flex shrink-0 items-center gap-2 whitespace-nowrap font-semibold tracking-tight max-[359px]:text-sm">
+      <span class="inline-block size-2.5 shrink-0 rounded-full bg-accent max-[359px]:hidden" aria-hidden="true"></span>
       {SITE.title}
     </a>
 
-    <nav class="flex items-center gap-1 text-sm" aria-label="Main">
+    <nav class="-mr-2 flex items-center text-sm sm:mr-0 sm:gap-1" aria-label="Main">
       {links.map((l) => (
         <a
           href={l.href}
           aria-current={isActive(l.href) ? 'page' : undefined}
           class:list={[
-            'rounded-md px-2.5 py-1.5 transition-colors hover:bg-zinc-100 dark:hover:bg-zinc-800',
+            'rounded-md px-1.5 py-1.5 transition-colors max-[374px]:px-1 max-[374px]:text-[13px] sm:px-2.5 hover:bg-zinc-100 dark:hover:bg-zinc-800',
             l.hideOnMobile && 'hidden sm:inline-block',
             isActive(l.href) ? 'font-medium text-zinc-900 dark:text-white' : 'text-zinc-600 dark:text-zinc-400',
           ]}

@@ -44,7 +44,6 @@ Search the repo for `TODO`. The main ones:
 - `src/content/projects/open-duck-mini/`: the real writeup and a cover photo.
 - `src/content/projects/example-project/`: delete once you have a second real project.
 - `src/content/blog/*.md`: the two placeholder posts.
-- `public/favicon.svg`: the default Astro icon.
 - `src/styles/global.css`: the `--color-accent` values if you want a different accent colour.
 
 ## How it is put together
@@ -61,7 +60,7 @@ src/
   pages/               one file per route
   lib/content.ts       sorting, tag grouping, date formatting
   styles/global.css    Tailwind setup, accent colour, Pagefind theme
-public/                copied as-is (favicon, CNAME)
+public/                copied as-is (favicon, link preview image, CNAME)
 .github/workflows/     the deploy pipeline
 ```
 
