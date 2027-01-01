@@ -24,7 +24,7 @@ export const SITE = {
   // Set any link to an empty string to hide it from the footer and About page.
   social: {
     github: 'https://github.com/upstboy',
-    email: 'mailto:hello@aidenuppal.com', // forwards to Gmail via Cloudflare Email Routing
+    email: 'mailto:aidenuppal@gmail.com',
     linkedin: '',
     youtube: '',
   },
