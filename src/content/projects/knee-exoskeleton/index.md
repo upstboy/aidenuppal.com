@@ -17,13 +17,13 @@ This is a knee exoskeleton that assists both knees, with one RobStride RS03 actu
 
 ## First prototype
 
-The first prototype is now built. One printed cuff wraps around the thigh and another wraps around the lower leg, with the RS03 held between them at the knee in a printed mount. The actuator turns the lower cuff directly through a printed link, while hard stops on the mount limit how far that link can rotate. Both cuffs have slots along their edges for the straps.
+The first prototype is now built. One printed cuff wraps around the thigh and another wraps around the calf, with the RS03 held between them at the knee in a printed mount. The actuator turns the calf cuff directly through a printed link, while hard stops on the mount limit how far that link can rotate. Both cuffs have slots along their edges for the straps.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
 ![The assembled prototype standing on a bed, with the large thigh cuff at the top, the black RS03 actuator at the knee and the smaller cuff at the bottom](./first-prototype.jpg)
 
-![The printed mount around the RS03 without the lower link attached, with the metal output face of the actuator showing](./actuator-mount.jpg)
+![The printed mount around the RS03 without the link attached, with the metal output face of the actuator showing](./actuator-mount.jpg)
 
 </div>
 
@@ -53,15 +53,25 @@ To test the actuator by hand, I mounted an RS03 on the same bike stand I use for
 
 ## What went wrong
 
-The first break was one of the hard stops. Each one was a printed post held by a single bolt, and the post snapped off at its base and cracked the mount around the bolt. I replaced the posts with longer printed stops that are held at more than one point rather than by a single bolt.
+The first break was one of the hard stops. The V1 hard stops used a screw threaded into a spacer, but a single screw was very weak and could bend easily. For V2, I used multiple screws for each hard stop and printed the part with 10 walls around them, which made it much stronger and more robust.
 
-The second break was the link between the actuator and the lower cuff, which snapped straight across just below the actuator. The broken edge shows that the link was mostly hollow, with thin walls around sparse infill. Despite this failure, the new hard stops, which are the black parts in the second photo, stayed in place.
+The second break was the link between the motor and the calf cuff, which snapped straight across just below the motor. Despite this failure, the V2 hard stops, which are the black parts in the second photo, stayed in place.
 
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
 ![The broken hard stop, with a bare bolt and cracked plastic where the post used to be, the other post still standing and the snapped piece lying behind the mount](./broken-hard-stop.jpg)
 
-![The snapped link, with the lower cuff on the left and the stub still bolted to the actuator on the right, next to the new black hard stops](./snapped-link.jpg)
+![The snapped link, with the calf cuff on the left and the stub still bolted to the motor on the right, next to the black V2 hard stops](./snapped-link.jpg)
+
+</div>
+
+To fix the link, I first made it twice as thick. I then split it into two pieces that are held together with screws, so that it is easy to swap if it ever breaks again, although I do not expect it to. I also added chamfers to help it resist bending.
+
+<div class="grid gap-4 sm:grid-cols-2 sm:items-start">
+
+![CAD of the redesigned link and calf cuff from the outside, with four screws holding the two pieces of the link together](./link-v2-outside.png)
+
+![CAD of the redesigned link and calf cuff from the inside, with the chamfers where the link changes width](./link-v2-inside.png)
 
 </div>
 
