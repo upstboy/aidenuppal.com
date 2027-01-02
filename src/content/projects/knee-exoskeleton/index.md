@@ -19,6 +19,10 @@ This is a knee exoskeleton that assists both knees, with one RobStride RS03 actu
 
 The first prototype is now built. One printed cuff wraps around the thigh and another wraps around the calf, with the RS03 held between them at the knee in a printed mount. The actuator turns the calf cuff directly through a printed link, while hard stops on the mount limit how far that link can rotate. Both cuffs have slots along their edges for the straps.
 
+I have now worn the prototype on my own leg, although I have not done any official testing with it yet.
+
+![Me sitting down with the exoskeleton strapped to my leg, with the thigh cuff above the knee, the actuator at the side of the knee and the calf cuff below it](./worn.jpg)
+
 <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
 
 ![The assembled prototype standing on a bed, with the large thigh cuff at the top, the black RS03 actuator at the knee and the smaller cuff at the bottom](./first-prototype.jpg)
@@ -37,7 +41,7 @@ Each leg only has the sensors that commercial knee exoskeletons use: the encoder
 
 ## Simulation
 
-Before anyone wears it, the controller is developed and tested in a simulator. The simulator plays back different movements, scores the controller against both goals and injects faults such as dropped CAN messages, frozen sensors and overheating motors to check that the exoskeleton fails safely. The control code itself never talks to hardware directly, so switching from the simulator to the real motors is a configuration change rather than a rewrite.
+Before any testing on a person, the controller is developed and tested in a simulator. The simulator plays back different movements, scores the controller against both goals and injects faults such as dropped CAN messages, frozen sensors and overheating motors to check that the exoskeleton fails safely. The control code itself never talks to hardware directly, so switching from the simulator to the real motors is a configuration change rather than a rewrite.
 
 This recording is from the dashboard I use to monitor the project. It replays simulated walking, stair climbing and standing up from a chair. The stick figure shows the leg, and the table next to it shows whether each foot is on the ground, the controller's guess, the knee angle, the torque the knee needs, the torque the motor gives and how much the muscle load changes. The charts below show the same torques and knee angle over the whole movement.
 
@@ -47,7 +51,7 @@ This recording is from the dashboard I use to monitor the project. It replays si
 
 ## Test bench
 
-To test the actuator by hand, I mounted an RS03 on the same bike stand I use for the robot leg, with a 3D printed mount and a lever arm attached to aluminum extrusion. End stops limit the arm to 119 degrees of travel, and the torque is capped in software well below the motor's peak. The bench test is set up so that the motor pushes in whichever direction I move the lever, which will let me measure how quickly the assistance starts and stops before anyone wears the exoskeleton.
+To test the actuator by hand, I mounted an RS03 on the same bike stand I use for the robot leg, with a 3D printed mount and a lever arm attached to aluminum extrusion. End stops limit the arm to 119 degrees of travel, and the torque is capped in software well below the motor's peak. The bench test is set up so that the motor pushes in whichever direction I move the lever, which will let me measure how quickly the assistance starts and stops before testing the exoskeleton on a person.
 
 ![The RS03 test bench on the bike stand, with the green printed mount and lever arm and a 48V power supply clamped beside it](./rs03-test-bench.jpg)
 
